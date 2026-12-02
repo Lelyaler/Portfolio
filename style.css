@@ -2037,6 +2037,7 @@ section[id] {
 }
 
 .hero-living-bottom .information__about {
+  width: 100%;
   max-width: 100%;
   text-align: left;
 }

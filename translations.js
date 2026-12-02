@@ -1,12 +1,12 @@
 const translations = {
   ru: {
     meta: {
-      title: "Валерия Чернявская - WordPress & Frontend Developer Portfolio",
-      description: "Портфолио WordPress & Frontend-разработчика Валерии Чернявской. Кастомные темы и плагины на PHP, блоки Gutenberg, WooCommerce, Core Web Vitals и интерактивный фронтенд.",
-      ogTitle: "Валерия Чернявская - WordPress & Frontend Developer Portfolio",
-      ogDesc: "Портфолио WordPress & Frontend-разработчика. Разработка кастомных тем и плагинов на PHP, Gutenberg, WooCommerce, Core Web Vitals и интерактивные интерфейсы.",
-      twitterTitle: "Валерия Чернявская - WordPress & Frontend Developer Portfolio",
-      twitterDesc: "Портфолио WordPress & Frontend-разработчика. Разработка кастомных тем и плагинов на PHP, Gutenberg, WooCommerce, Core Web Vitals и интерактивные интерфейсы."
+      title: "Валерия Чернявская - Full-Stack WordPress Developer Portfolio",
+      description: "Портфолио Full-Stack WordPress разработчика Валерии Чернявской. Кастомные темы и плагины на PHP, нативный Gutenberg (Block API), WooCommerce, безопасность и оптимизация Core Web Vitals.",
+      ogTitle: "Валерия Чернявская - Full-Stack WordPress Developer Portfolio",
+      ogDesc: "Портфолио Full-Stack WordPress разработчика. Кастомные темы и плагины на PHP, нативный Gutenberg, WooCommerce, REST API, безопасность и оптимизация Core Web Vitals.",
+      twitterTitle: "Валерия Чернявская - Full-Stack WordPress Developer Portfolio",
+      twitterDesc: "Портфолио Full-Stack WordPress разработчика. Кастомные темы и плагины на PHP, нативный Gutenberg, WooCommerce, REST API, безопасность и оптимизация Core Web Vitals."
     },
     nav: {
       about: "Обо мне",
@@ -19,25 +19,25 @@ const translations = {
       title: "Привет, меня зовут Лера",
       subtitlePrefix: "Я -",
       roles: [
-        "WordPress & PHP разработчик",
-        "Frontend разработчик"
+        "Full-Stack WordPress разработчик",
+        "PHP & WooCommerce инженер"
       ],
       projectsBtn: "Проекты",
       contactsBtn: "Контакты"
     },
     about: {
       title: "Обо мне",
-      p1: "WordPress & Frontend Developer с 4+ годами коммерческого опыта (продуктовая разработка в iGaming и клиентские проекты). Разрабатываю кастомные темы и интерфейсы (PHP, HTML5, CSS3, JavaScript) без тяжелых визуальных конструкторов, интернет-магазины на WooCommerce и блоки Gutenberg. Проектирую решения с упором на производительность: сокращаю LCP, устраняю сдвиги вёрстки (CLS) и оптимизирую Core Web Vitals.",
-      p2: "Работала в <strong>MaxBitSolution (iGaming, резидент ПВТ Беларуси)</strong>. Плотно взаимодействовала с SEO-командой: оперативно устраняла баги и критические ошибки, влияющие на ранжирование и индексацию (среднее время решения: 2–4 часа). Разрабатывала кастомные модули, создавала блоки Gutenberg на ACF Pro, специализированные плагины под бизнес-задачи и внедряла семантическую микроразметку Schema.org (JSON-LD).",
-      p3: "Параллельно разрабатываю клиентские проекты под ключ. В работе делаю упор на современную AI-driven разработку: Claude Code и автономные AI-агенты у меня часть ежедневного процесса — от проектирования прототипов и генерации бойлерплейта до статического анализа и тестов. При этом архитектуру решений проектирую сама, а окончательный код лично проверяю, валидирую и тестирую перед отправкой в продакшн. Обеспечиваю полный цикл запуска: от сборки на Vite/Webpack до контейнеризации в Docker и деплоя на VPS (Linux/SSH, SSL, DNS).",
+      p1: "<strong>Full-Stack WordPress Developer</strong> с <strong>4 годами коммерческого опыта</strong> (iGaming-продукт и фриланс с 2022 года). Пишу кастомные темы, плагины и интеграции на <strong>PHP (ООП, PSR-4, REST API)</strong> без конструкторов, магазины на <strong>WooCommerce (HPOS)</strong> и блоки <strong>Gutenberg (Block API, ACF Pro)</strong> — с упором на безопасность и <strong>Core Web Vitals</strong>.",
+      p2: "Работала в <strong>MaxBitSolution (iGaming, ПВТ Беларуси)</strong> в связке с SEO-командой: закрывала критические баги индексации и ранжирования за <strong>2–4 часа</strong>, разрабатывала кастомные плагины, блоки Gutenberg на ACF Pro и микроразметку <strong>Schema.org (JSON-LD)</strong>.",
+      p3: "Параллельно веду клиентские проекты под ключ. В ежедневной работе использую <strong>Claude Code</strong> и AI-агентов для прототипирования, бойлерплейта и проверок, при этом архитектуру проектирую сама и лично валидирую весь код. Закрываю полный цикл запуска: <strong>Vite/Webpack</strong>, <strong>Docker</strong> и деплой на <strong>VPS (Linux/SSH, SSL, DNS)</strong>.",
       comp1Title: "Кастомный WordPress & PHP",
-      comp1Desc: "Разработка тем и плагинов с нуля на PHP, использование хуков и фильтров, кастомные REST API эндпоинты.",
-      comp2Title: "Gutenberg & Админка",
-      comp2Desc: "Создание кастомных блоков и паттернов Gutenberg на ACF Pro. Настройка удобного и интуитивного интерфейса редактирования для контент-менеджеров без участия разработчика.",
-      comp3Title: "Mobile-First & Вёрстка",
-      comp3Desc: "Адаптивная семантическая вёрстка под мобильный трафик (90%+). Отдаю предпочтение чистому CSS3 и нативному JS для максимальной скорости и отсутствия лишнего оверхеда, а при необходимости под требования проекта использую SCSS, Tailwind CSS и методологию БЭМ.",
-      comp4Title: "Деплой, Хостинг & SEO",
-      comp4Desc: "Подбор и управление DNS, SSL-сертификаты, деплой на VPS (Linux/SSH), контейнеризация в Docker, техническое SEO и микроразметка Schema.org."
+      comp1Desc: "Темы и плагины с нуля (ООП, PSR-4, хуки/фильтры), кастомные REST API эндпоинты, интеграция внешних API и платёжек, безопасность WP (nonce, $wpdb->prepare, санитизация).",
+      comp2Title: "Gutenberg (Block API) & Админка",
+      comp2Desc: "Нативные блоки Gutenberg (Block API v3) и гибкие паттерны на ACF Pro. Проектирование удобной админ-панели, чтобы контент-команда собирала страницы без риска сломать вёрстку.",
+      comp3Title: "Frontend, Performance & CWV",
+      comp3Desc: "Mobile-First (90%+ трафика), чистый CSS3 и JavaScript (ES6+) без лишнего оверхеда, SCSS, Tailwind CSS и БЭМ. Оптимизация критического рендеринга, LCP, INP и CLS.",
+      comp4Title: "Деплой, Кэширование & SEO",
+      comp4Desc: "VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, кэширование (Transients / Object Cache), DNS/SSL, zero-downtime миграции, техническое SEO и Schema.org JSON-LD."
     },
     skills: {
       title: "Навыки",
@@ -47,15 +47,16 @@ const translations = {
     },
     projects: {
       title: "Проекты",
-      tabsAria: "Категории проектов",
-      filterWordpress: "WordPress (Темы & Плагины)",
-      filterThemes: "Темы WordPress",
-      filterPlugins: "Плагины WordPress",
-      filterFrontend: "Фронтенд & Интерфейсы",
+      groupWpTitle: "WordPress & Инженерные решения",
+      groupWpDesc: "Кастомные темы и плагины на PHP без конструкторов, нативный Gutenberg (Block API), WooCommerce и инструменты технического SEO/GEO.",
+      groupFrontendTitle: "Фронтенд-проекты",
+      groupFrontendDesc: "Интерактивные интерфейсы на чистом JavaScript (ES6+), SCSS и Tailwind CSS: iGaming-лобби, e-commerce каталоги и быстрые сайты с оптимизацией Core Web Vitals.",
       visitBtn: "Live Demo",
       githubBtn: "GitHub",
+      demoBtn: "▶ Видео-демо",
+      demoCloseAria: "Закрыть демо",
       expandOpen: "Свернуть",
-      expandClosed: (count) => `Показать все проекты (ещё ${count})`,
+      expandClosed: (count) => `Показать остальные проекты (ещё ${count})`,
       cards: {
         cyberpunkTheme: {
           badge: "Кастомная тема",
@@ -84,7 +85,7 @@ const translations = {
         seoSentinel: {
           badge: "AI / GEO / SEO",
           title: "SEO Sentinel — AI Search & GEO Copilot",
-          desc: "Мультиагентная платформа глубокого технического аудита, анализа поисковых лидеров и Generative Engine Optimization (GEO). Оценка цитируемости нейросетями (Perplexity/ChatGPT), автогенерация Schema.org JSON-LD и обход WAF/Cloudflare.",
+          desc: "Мультиагентная платформа глубокого технического аудита, анализа поисковых лидеров и Generative Engine Optimization (GEO). Оценка цитируемости нейросетями (Perplexity/ChatGPT), автогенерация Schema.org JSON-LD и аудит защищённых ресурсов и HTTP-заголовков.",
           tech: "PHP 8.2, PSR-4, Agentic Coding, GEO, Schema.org, Tailwind CSS, Docker"
         },
         metaTags: {
@@ -94,10 +95,10 @@ const translations = {
           tech: "WordPress Plugin, PHP, SEO, OpenGraph, JSON-LD"
         },
         multigeo: {
-          badge: "iGaming / MultiGEO",
-          title: "MultiGEO & Satellite Engine",
-          desc: "Модуль локализации и управления сателлитными сетками. Автоматическое клонирование посадочных страниц под целевые ГЕО, дифференцированная каноникализация (Googlebot vs YandexBot) и защищённый REST API для PBN.",
-          tech: "PHP, REST API, ACF Pro Sync, Hreflang, Bot Targeting"
+          badge: "MultiGEO / Multi-Site",
+          title: "MultiGEO & Multi-Site Engine",
+          desc: "Модуль мультиязычной и мультирегиональной локализации для международных веб-сеток. Автоматическое клонирование и синхронизация посадочных страниц под целевые ГЕО, управление canonical и hreflang под требования поисковых систем (Google/Yandex) и защищённый REST API.",
+          tech: "PHP, REST API, ACF Pro Sync, Hreflang, Multi-Site"
         },
         cyberpunkFrontend: {
           badge: "Promo / Анимации",
@@ -187,7 +188,7 @@ const translations = {
     },
     contacts: {
       title: "Контакты",
-      subtitle: "Открыта к интересным предложениям о сотрудничестве, фронтенд-проектам и коммерческой разработке.",
+      subtitle: "Открыта к предложениям на позицию Full-Stack Developer, сложной коммерческой разработке на PHP/WooCommerce и продуктовым проектам.",
       nameLabel: "Имя",
       nameValue: "Валерия Чернявская",
       copyNameAria: "Скопировать имя",
@@ -195,6 +196,7 @@ const translations = {
       telegramAria: "Написать в Telegram",
       githubLabel: "GitHub",
       githubAria: "Профиль на GitHub",
+      copyGithubAria: "Скопировать ссылку на GitHub",
       emailLabel: "Почта",
       emailAria: "Отправить email",
       emailCopyAria: "Скопировать email в буфер обмена",
@@ -202,16 +204,21 @@ const translations = {
       copyTelegramAria: "Скопировать Telegram",
       phoneLabel: "Телефон",
       phoneAria: "Позвонить по телефону",
+      copyPhoneAria: "Скопировать телефон",
       linkedinLabel: "LinkedIn",
       linkedinAria: "Профиль в LinkedIn",
       resumeTitle: "Резюме",
       resumeDesc: "Открыть резюме",
       resumeLink: "https://lelyaler.github.io/anketa/",
       resumeAria: "Открыть резюме онлайн",
+      resumePdfLink: "./cv/резюме.pdf",
+      resumePdfName: "Valeriya_Cherniavskaya_CV_RU.pdf",
+      resumePdfAria: "Скачать резюме в PDF",
+      resumePdfTitle: "Скачать PDF",
       copied: "Скопировано!"
     },
     footer: {
-      copy: "© 2026 Валерия Чернявская. WordPress & Frontend Developer Portfolio."
+      copy: "© 2026 Валерия Чернявская. Full-Stack WordPress Developer Portfolio."
     },
     ui: {
       scrollTop: "Наверх",
@@ -222,12 +229,12 @@ const translations = {
   },
   en: {
     meta: {
-      title: "Valeriya Cherniavskaya - WordPress & Frontend Developer Portfolio",
-      description: "Portfolio of WordPress & Frontend Developer Valeriya Cherniavskaya. Custom PHP themes & plugins, Gutenberg blocks, WooCommerce, Core Web Vitals, and interactive frontend.",
-      ogTitle: "Valeriya Cherniavskaya - WordPress & Frontend Developer Portfolio",
-      ogDesc: "Portfolio of WordPress & Frontend Developer. Custom PHP themes & plugins, Gutenberg, WooCommerce, Core Web Vitals, and interactive UI engineering.",
-      twitterTitle: "Valeriya Cherniavskaya - WordPress & Frontend Developer Portfolio",
-      twitterDesc: "Portfolio of WordPress & Frontend Developer. Custom PHP themes & plugins, Gutenberg, WooCommerce, Core Web Vitals, and interactive UI engineering."
+      title: "Valeriya Cherniavskaya - Full-Stack WordPress Developer Portfolio",
+      description: "Portfolio of Full-Stack WordPress Developer Valeriya Cherniavskaya. Custom PHP themes & plugins, native Gutenberg (Block API), WooCommerce, WP security, and Core Web Vitals.",
+      ogTitle: "Valeriya Cherniavskaya - Full-Stack WordPress Developer Portfolio",
+      ogDesc: "Portfolio of Full-Stack WordPress Developer. Custom PHP themes & plugins, native Gutenberg, WooCommerce, REST API, WP security, and Core Web Vitals optimization.",
+      twitterTitle: "Valeriya Cherniavskaya - Full-Stack WordPress Developer Portfolio",
+      twitterDesc: "Portfolio of Full-Stack WordPress Developer. Custom PHP themes & plugins, native Gutenberg, WooCommerce, REST API, WP security, and Core Web Vitals optimization."
     },
     nav: {
       about: "About",
@@ -240,25 +247,25 @@ const translations = {
       title: "Hi, I'm Valeriya",
       subtitlePrefix: "I'm a",
       roles: [
-        "WordPress & PHP Developer",
-        "Frontend Developer"
+        "Full-Stack WordPress Developer",
+        "PHP & WooCommerce Engineer"
       ],
       projectsBtn: "Projects",
       contactsBtn: "Contacts"
     },
     about: {
       title: "About Me",
-      p1: "WordPress & Frontend Developer with 4+ years of commercial web development experience (iGaming product engineering and client projects). I build custom themes and interactive interfaces (PHP, HTML5, CSS3, JavaScript) without heavy visual builders, scalable WooCommerce stores, and Gutenberg blocks, focusing heavily on performance: reducing LCP, eliminating layout shifts (CLS), and optimizing Core Web Vitals.",
-      p2: "At <strong>MaxBitSolution (iGaming, Belarus HTP resident)</strong>, I worked in close collaboration with the SEO team: rapidly resolved critical technical issues and bugs impacting search rankings (average resolution time: 2–4 hours). Developed custom modules, engineered Gutenberg blocks with ACF Pro, built business-specific plugins, and implemented Schema.org (JSON-LD) structured data.",
-      p3: "I also deliver end-to-end client projects. I leverage a modern AI-driven development workflow: using Claude Code and autonomous AI agents for rapid prototyping, boilerplate generation, and static analysis. However, I design the system architecture myself and personally inspect, test, and validate all final code before production. I manage the full launch lifecycle: from Vite/Webpack builds to Docker containerization and VPS deployment (Linux/SSH, SSL, DNS).",
+      p1: "<strong>Full-Stack WordPress Developer</strong> with <strong>4 years of commercial experience</strong> (iGaming product team &amp; freelance since 2022). I build custom <strong>PHP (OOP, PSR-4, REST API)</strong> themes and plugins without page builders, <strong>WooCommerce (HPOS)</strong> stores, and <strong>Gutenberg (Block API, ACF Pro)</strong> blocks focused on security and <strong>Core Web Vitals</strong>.",
+      p2: "At <strong>MaxBitSolution (iGaming, Belarus HTP resident)</strong>, I partnered closely with the SEO team — resolving critical indexing and ranking bugs within <strong>2–4 hours</strong>, engineering custom plugins, ACF Pro Gutenberg blocks, and <strong>Schema.org (JSON-LD)</strong> structured data.",
+      p3: "Alongside product work, I deliver end-to-end client projects. I integrate <strong>Claude Code</strong> and AI agents into daily prototyping, boilerplate, and QA while designing the architecture and validating every line myself. Full launch cycle: <strong>Vite/Webpack</strong>, <strong>Docker</strong>, and <strong>VPS deployment (Linux/SSH, SSL, DNS)</strong>.",
       comp1Title: "Custom WordPress & PHP",
-      comp1Desc: "Theme and plugin development from scratch in PHP, WordPress hooks & filters, and custom REST API endpoints.",
-      comp2Title: "Gutenberg & Admin UI",
-      comp2Desc: "Custom Gutenberg blocks and patterns with ACF Pro. Intuitive editorial experience for content managers without risking broken layouts.",
-      comp3Title: "Mobile-First & Frontend",
-      comp3Desc: "Responsive semantic markup with a mobile-first focus (90%+). I prefer clean CSS3 and vanilla JS for peak performance and zero overhead, while working with SCSS, Tailwind CSS, and BEM whenever project requirements call for them.",
-      comp4Title: "Deployment, Hosting & SEO",
-      comp4Desc: "DNS and SSL management, VPS deployment (Linux/SSH), Docker containerization, technical SEO, and Schema.org structured data."
+      comp1Desc: "Themes & plugins from scratch (OOP, PSR-4, hooks/filters), custom REST API endpoints, external API & payment integrations, and WP security (nonces, $wpdb->prepare, sanitization).",
+      comp2Title: "Gutenberg (Block API) & Admin UI",
+      comp2Desc: "Native Gutenberg blocks (Block API v3) and flexible ACF Pro patterns. Intuitive editorial workflows so content teams can build pages without breaking layouts.",
+      comp3Title: "Frontend, Performance & CWV",
+      comp3Desc: "Mobile-First (90%+ traffic), clean CSS3 and vanilla JS (ES6+) with zero overhead, SCSS, Tailwind CSS, and BEM. Critical rendering path, LCP, INP, and CLS optimization.",
+      comp4Title: "Deployment, Caching & SEO",
+      comp4Desc: "VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, caching (Transients / Object Cache), DNS/SSL, zero-downtime migrations, technical SEO, and Schema.org JSON-LD."
     },
     skills: {
       title: "Skills",
@@ -268,15 +275,16 @@ const translations = {
     },
     projects: {
       title: "Projects",
-      tabsAria: "Project categories",
-      filterWordpress: "WordPress (Themes & Plugins)",
-      filterThemes: "WordPress Themes",
-      filterPlugins: "WordPress Plugins",
-      filterFrontend: "Frontend & Interfaces",
+      groupWpTitle: "WordPress & Engineering",
+      groupWpDesc: "Custom PHP themes & plugins without page builders, native Gutenberg (Block API), WooCommerce, and technical SEO/GEO tooling.",
+      groupFrontendTitle: "Frontend Projects",
+      groupFrontendDesc: "Interactive interfaces built with vanilla JavaScript (ES6+), SCSS, and Tailwind CSS: iGaming lobbies, e-commerce catalogs, and fast websites optimized for Core Web Vitals.",
       visitBtn: "Live Demo",
       githubBtn: "GitHub",
+      demoBtn: "▶ Watch Demo",
+      demoCloseAria: "Close demo",
       expandOpen: "Collapse",
-      expandClosed: (count) => `Show all projects (${count} more)`,
+      expandClosed: (count) => `Show remaining projects (${count} more)`,
       cards: {
         cyberpunkTheme: {
           badge: "Custom Theme",
@@ -305,7 +313,7 @@ const translations = {
         seoSentinel: {
           badge: "AI / GEO / SEO",
           title: "SEO Sentinel — AI Search & GEO Copilot",
-          desc: "Multi-agent technical SEO & Generative Engine Optimization (GEO) platform. Evaluates AI search citation readiness (Perplexity, ChatGPT, Google AI Overviews), generates Schema.org JSON-LD, detects SERP content gaps, and bypasses Cloudflare WAF.",
+          desc: "Multi-agent technical SEO & Generative Engine Optimization (GEO) platform. Evaluates AI search citation readiness (Perplexity, ChatGPT, Google AI Overviews), generates Schema.org JSON-LD, detects SERP content gaps, and audits HTTP headers and edge protection.",
           tech: "PHP 8.2, PSR-4, Agentic Coding, GEO, Schema.org, Tailwind CSS, Docker"
         },
         metaTags: {
@@ -315,10 +323,10 @@ const translations = {
           tech: "WordPress Plugin, PHP, SEO, OpenGraph, JSON-LD"
         },
         multigeo: {
-          badge: "iGaming / MultiGEO",
-          title: "MultiGEO & Satellite Engine",
-          desc: "Multi-region localization and satellite management engine. Automated landing page replication across target GEOs, differentiated bot routing (Googlebot vs YandexBot), and secure REST API for PBN networks.",
-          tech: "PHP, REST API, ACF Pro Sync, Hreflang, Bot Targeting"
+          badge: "MultiGEO / Multi-Site",
+          title: "MultiGEO & Multi-Site Engine",
+          desc: "Multi-region localization and multi-site publishing engine. Automated landing page cloning and content sync across target GEOs, search-engine-specific canonical & hreflang orchestration (Google/Yandex), and a secure REST API.",
+          tech: "PHP, REST API, ACF Pro Sync, Hreflang, Multi-Site"
         },
         cyberpunkFrontend: {
           badge: "Promo / Animations",
@@ -408,7 +416,7 @@ const translations = {
     },
     contacts: {
       title: "Contacts",
-      subtitle: "Open to exciting collaboration opportunities, frontend projects, and commercial development.",
+      subtitle: "Open to Full-Stack Developer roles, complex PHP/WooCommerce engineering, and product teams.",
       nameLabel: "Name",
       nameValue: "Valeriya Cherniavskaya",
       copyNameAria: "Copy name",
@@ -416,6 +424,7 @@ const translations = {
       telegramAria: "Message on Telegram",
       githubLabel: "GitHub",
       githubAria: "GitHub profile",
+      copyGithubAria: "Copy GitHub link",
       emailLabel: "Email",
       emailAria: "Send email",
       emailCopyAria: "Copy email to clipboard",
@@ -423,16 +432,21 @@ const translations = {
       copyTelegramAria: "Copy Telegram",
       phoneLabel: "Phone",
       phoneAria: "Call by phone",
+      copyPhoneAria: "Copy phone number",
       linkedinLabel: "LinkedIn",
       linkedinAria: "Open LinkedIn profile",
       resumeTitle: "CV",
       resumeDesc: "Open CV",
       resumeLink: "https://lelyaler.github.io/cv/",
       resumeAria: "Open CV online",
+      resumePdfLink: "./cv/cv.pdf",
+      resumePdfName: "Valeriya_Cherniavskaya_CV_EN.pdf",
+      resumePdfAria: "Download CV as PDF",
+      resumePdfTitle: "Download PDF",
       copied: "Copied!"
     },
     footer: {
-      copy: "© 2026 Valeriya Cherniavskaya. WordPress & Frontend Developer Portfolio."
+      copy: "© 2026 Valeriya Cherniavskaya. Full-Stack WordPress Developer Portfolio."
     },
     ui: {
       scrollTop: "Back to top",

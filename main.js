@@ -14,6 +14,7 @@ const typeText = document.querySelector(".information__subtitle-text");
 const pipe = document.querySelector(".pipe");
 let textInterval = null;
 let pipeInterval = null;
+let phaseTimeout = null;
 let counter = 0;
 let symbolCounter = 0;
 let pipeCheck = true;
@@ -26,20 +27,24 @@ function getPipe() {
 
 function changeTypeText() {
   if (counter >= phraseArray.length) counter = 0;
+  clearTimeout(phaseTimeout);
   if (symbolCounter === 0) {
     pipeCheck = true;
-    setTimeout(() => {
-      textInterval = setInterval(printText, 140, 1);
+    pipe.style.display = "inline-block";
+    phaseTimeout = setTimeout(() => {
       clearInterval(pipeInterval);
-    }, 400);
-  }
-  if (symbolCounter > 0) {
+      textInterval = setInterval(printText, 75, 1);
+    }, 350);
+  } else {
     pipeCheck = true;
     pipe.style.display = "inline-block";
+    clearInterval(pipeInterval);
     pipeInterval = setInterval(getPipe, 500);
-    setTimeout(() => {
-      textInterval = setInterval(printText, 60, -1);
-    }, 1200);
+    phaseTimeout = setTimeout(() => {
+      clearInterval(pipeInterval);
+      pipe.style.display = "inline-block";
+      textInterval = setInterval(printText, 40, -1);
+    }, 4500);
   }
   function typeTextAnimation(phrase) {
     if (symbolCounter >= phrase.length + 1) {
@@ -64,9 +69,11 @@ function changeTypeText() {
 function restartTypewriter() {
   clearInterval(textInterval);
   clearInterval(pipeInterval);
+  clearTimeout(phaseTimeout);
   counter = 0;
-  symbolCounter = 0;
-  typeText.textContent = "";
+  const initialPhrase = phraseArray[0] || "";
+  typeText.textContent = initialPhrase;
+  symbolCounter = initialPhrase.length + 1;
   changeTypeText();
 }
 
@@ -153,7 +160,7 @@ if (isMobileDevice) {
 } else {
   Splitting();
 }
-changeTypeText();
+restartTypewriter();
 
 // smooth scroll
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -204,7 +211,25 @@ function slideUp(selector, extra = {}) {
 }
 
 function onReveal(trigger, offset, callback) {
-  ScrollTrigger.create({ trigger, start: `top bottom-=${offset}`, once: true, onEnter: callback });
+  const el = document.querySelector(trigger);
+  if (!el) return;
+  let done = false;
+  const run = () => {
+    if (done) return;
+    done = true;
+    callback();
+  };
+  ScrollTrigger.create({
+    trigger: el,
+    start: `top bottom-=${offset}`,
+    once: true,
+    onEnter: run,
+    onEnterBack: run,
+  });
+  // если страница открылась сразу по якорной ссылке (#projects, #contacts и т.д.)
+  if (el.getBoundingClientRect().top < window.innerHeight) {
+    run();
+  }
 }
 
 onReveal(".about", 100, () => {
@@ -216,19 +241,19 @@ onReveal(".about", 100, () => {
     gsap.to(".about .about__description .word", { stagger: 0.015, opacity: 1, ease: "power2.inOut" });
   }
 });
-onReveal(".about", 150, () => slideUp(".about__list li"));
 onReveal(".skills", 150, () => {
   revealTitle(".skills h2 .char");
   slideUp(".skills__list");
 });
 onReveal(".projects", 150, () => {
-  slideUp(".projects__card:not(.projects__card--hidden)");
   revealTitle(".projects h2 .char");
 });
 onReveal(".contacts", 150, () => {
   revealTitle(".contacts h2 .char");
   slideUp(".contacts__list li", { stagger: 0.05 });
 });
+
+window.addEventListener("load", () => ScrollTrigger.refresh());
 
 // навигация
 document.querySelectorAll(".header__nav-link, .link-btn").forEach((link) => {
@@ -344,49 +369,51 @@ document.querySelectorAll(".about__copy-btn").forEach((btn) => {
   });
 });
 
-// проекты: вкладки и кнопка "показать все"
-const INITIAL_LIMIT = 9;
-const tabBtns = document.querySelectorAll(".wp-tab-btn");
-const cards = [...document.querySelectorAll(".wp-card[data-category]")];
-const expandBtn = document.getElementById("projects-expand-btn");
-const expandText = expandBtn.querySelector(".projects__expand-btn-text");
-const moreContainer = document.querySelector(".projects__more-container");
-let activeFilter = document.querySelector(".wp-tab-btn.is-active").dataset.filter;
-let isProjectsOpen = false;
+// проекты: центрирование одиночной карточки и кнопка "показать остальные" для каждой секции
+const GROUP_INITIAL_LIMIT = 6;
+const projectGrids = [...document.querySelectorAll(".wp-solutions__grid")];
+const projectGroups = [...document.querySelectorAll(".projects-group")].map((group) => ({
+  el: group,
+  cards: [...group.querySelectorAll(".wp-card")],
+  expandBtn: group.querySelector(".projects__expand-btn"),
+  expandText: group.querySelector(".projects__expand-btn-text"),
+  moreContainer: group.querySelector(".projects__more-container"),
+  isExpanded: false,
+}));
 
-function getCategoryCards() {
-  return cards.filter((card) => activeFilter === "all" || card.dataset.category === activeFilter);
+function updateLoneCards() {
+  const perRow = window.innerWidth > 1024 ? 3 : window.innerWidth > 680 ? 2 : 1;
+  projectGrids.forEach((grid) => {
+    const visible = [...grid.querySelectorAll(".wp-card:not(.is-hidden)")];
+    visible.forEach((card) => card.classList.remove("is-lone-card"));
+    if (perRow > 1 && visible.length % perRow === 1) {
+      visible[visible.length - 1].classList.add("is-lone-card");
+    }
+  });
 }
 
-// последнюю карточку в неполном ряду центрируем
-function updateLoneCards() {
-  const visible = cards.filter((card) => !card.classList.contains("is-hidden"));
-  const perRow = window.innerWidth > 1024 ? 3 : window.innerWidth > 680 ? 2 : 1;
-  cards.forEach((card) => card.classList.remove("is-lone-card"));
-  if (perRow > 1 && visible.length % perRow === 1) {
-    visible[visible.length - 1].classList.add("is-lone-card");
-  }
+function updateGroupExpandButton(group) {
+  if (!group.expandBtn || !group.expandText || !group.moreContainer) return;
+  const extraCount = group.cards.length - GROUP_INITIAL_LIMIT;
+  group.moreContainer.style.display = extraCount > 0 ? "flex" : "none";
+  if (extraCount <= 0) return;
+  group.expandBtn.classList.toggle("is-open", group.isExpanded);
+  group.expandBtn.setAttribute("aria-expanded", String(group.isExpanded));
+  group.expandText.textContent = group.isExpanded
+    ? t("projects.expandOpen")
+    : t("projects.expandClosed")(extraCount);
 }
 
 function updateExpandButton() {
-  const extraCount = getCategoryCards().length - INITIAL_LIMIT;
-  moreContainer.style.display = extraCount > 0 ? "flex" : "none";
-  if (extraCount <= 0) return;
-  expandBtn.classList.toggle("is-open", isProjectsOpen);
-  expandText.textContent = isProjectsOpen ? t("projects.expandOpen") : t("projects.expandClosed")(extraCount);
+  projectGroups.forEach(updateGroupExpandButton);
 }
 
-function renderProjects(animate = false) {
-  const categoryCards = getCategoryCards();
-  cards.forEach((card) => {
-    if (!categoryCards.includes(card)) card.classList.add("is-hidden");
-  });
-
-  categoryCards.forEach((card, index) => {
-    const isExtra = index >= INITIAL_LIMIT;
+function renderGroupProjects(group, animate = false) {
+  group.cards.forEach((card, index) => {
+    const isExtra = index >= GROUP_INITIAL_LIMIT;
     card.classList.toggle("wp-card--extra", isExtra);
 
-    if (isExtra && !isProjectsOpen) {
+    if (isExtra && !group.isExpanded) {
       card.classList.add("is-hidden");
       return;
     }
@@ -397,7 +424,7 @@ function renderProjects(animate = false) {
       gsap.fromTo(
         card,
         { opacity: 0, y: 15 },
-        { opacity: 1, y: 0, duration: 0.35, delay: (index % 3) * 0.05, ease: "power2.out" }
+        { opacity: 1, y: 0, duration: 0.35, delay: ((index - GROUP_INITIAL_LIMIT) % 3) * 0.05, ease: "power2.out" }
       );
     } else if (!animate) {
       card.style.opacity = "1";
@@ -406,32 +433,108 @@ function renderProjects(animate = false) {
   });
 
   updateLoneCards();
-  updateExpandButton();
+  updateGroupExpandButton(group);
   setTimeout(() => ScrollTrigger.refresh(), 200);
 }
 
-tabBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    activeFilter = btn.dataset.filter;
-    tabBtns.forEach((b) => {
-      b.classList.toggle("is-active", b === btn);
-      b.setAttribute("aria-selected", b === btn);
-    });
-    renderProjects(true);
+projectGroups.forEach((group) => {
+  group.expandBtn?.addEventListener("click", () => {
+    group.isExpanded = !group.isExpanded;
+    if (!group.isExpanded && group.el.getBoundingClientRect().top < 0) {
+      scrollToTarget(`#${group.el.id}`, -30);
+    }
+    renderGroupProjects(group, group.isExpanded);
   });
-});
-
-expandBtn.addEventListener("click", () => {
-  isProjectsOpen = !isProjectsOpen;
-  if (!isProjectsOpen) {
-    const section = document.getElementById("projects");
-    if (section.getBoundingClientRect().top < 0) scrollToTarget("#projects");
-  }
-  renderProjects(isProjectsOpen);
+  renderGroupProjects(group);
 });
 
 window.addEventListener("resize", updateLoneCards);
-renderProjects();
+
+// ленивое hover-превью видео/анимаций на карточках проектов (data-demo-video="./videos/name.mp4")
+if (!prefersReducedMotion && !isMobileDevice) {
+  document.querySelectorAll(".wp-card__preview[data-demo-video]").forEach((preview) => {
+    const src = preview.dataset.demoVideo;
+    if (!src) return;
+    let videoEl = null;
+
+    preview.addEventListener("pointerenter", () => {
+      if (!videoEl) {
+        videoEl = document.createElement("video");
+        videoEl.className = "wp-card__preview-video";
+        videoEl.src = src;
+        videoEl.muted = true;
+        videoEl.loop = true;
+        videoEl.playsInline = true;
+        videoEl.preload = "none";
+        videoEl.setAttribute("aria-hidden", "true");
+        videoEl.addEventListener("playing", () => videoEl.classList.add("is-playing"));
+        preview.appendChild(videoEl);
+      }
+      videoEl.play().catch(() => {});
+    });
+
+    preview.addEventListener("pointerleave", () => {
+      if (!videoEl) return;
+      videoEl.pause();
+      videoEl.classList.remove("is-playing");
+    });
+  });
+}
+
+// модалка для просмотра видео/GIF-демо проектов (кнопка с data-demo-modal="./videos/name.mp4")
+const demoModal = document.getElementById("demo-modal");
+const demoModalTitle = document.getElementById("demo-modal-title");
+const demoModalMedia = document.getElementById("demo-modal-media");
+const demoModalClose = document.getElementById("demo-modal-close");
+
+function closeDemoModal() {
+  if (!demoModal || !demoModal.open) return;
+  demoModal.close();
+  demoModalMedia.innerHTML = "";
+}
+
+function openDemoModal(src, title) {
+  if (!demoModal || !src) return;
+  demoModalTitle.textContent = title || "Demo";
+  demoModalMedia.innerHTML = "";
+
+  const isVideo = /\.(mp4|webm|ogg)(\?.*)?$/i.test(src);
+  if (isVideo) {
+    const video = document.createElement("video");
+    video.src = src;
+    video.controls = true;
+    video.autoplay = true;
+    video.muted = true;
+    video.loop = true;
+    video.playsInline = true;
+    demoModalMedia.appendChild(video);
+  } else {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = title || "Project demo";
+    demoModalMedia.appendChild(img);
+  }
+
+  demoModal.showModal();
+}
+
+if (demoModal) {
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-demo-modal]");
+    if (!trigger) return;
+    e.preventDefault();
+    const cardTitle = trigger.closest(".wp-card")?.querySelector(".wp-card__title")?.textContent?.trim();
+    openDemoModal(trigger.dataset.demoModal, trigger.dataset.demoTitle || cardTitle);
+  });
+
+  demoModalClose?.addEventListener("click", closeDemoModal);
+  demoModal.addEventListener("click", (e) => {
+    if (e.target === demoModal) closeDemoModal();
+  });
+  demoModal.addEventListener("close", () => {
+    demoModalMedia.innerHTML = "";
+  });
+}
 
 // мобильное меню
 const burger = document.getElementById("header-burger");

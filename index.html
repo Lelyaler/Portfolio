@@ -37,12 +37,10 @@
       sizes="180x180"
       href="./images/favicon-32x32.png"
     />
-    <link rel="preconnect" href="https://images.higgs.ai" crossorigin />
-    <link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin />
     <link
       rel="preload"
       as="image"
-      href="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261031_040619_2f6f349e-a4a7-40db-8e9b-03b6acd8b99a.png&w=480&q=85"
+      href="./images/face/rest-480.webp"
       type="image/webp"
       fetchpriority="high"
     />
@@ -53,11 +51,11 @@
     <noscript>
       <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
     </noscript>
-    <link rel="stylesheet" href="style.css?v=69" />
-    <title>Валерия Чернявская - WordPress &amp; Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css?v=81" />
+    <title>Валерия Чернявская - Full-Stack WordPress Developer Portfolio</title>
     <meta
       name="description"
-      content="Портфолио WordPress &amp; Frontend-разработчика Валерии Чернявской. Кастомные темы и плагины на PHP, блоки Gutenberg, WooCommerce, Core Web Vitals и интерактивный фронтенд."
+      content="Портфолио Full-Stack WordPress разработчика Валерии Чернявской. Кастомные темы и плагины на PHP, нативный Gutenberg (Block API), WooCommerce, безопасность и оптимизация Core Web Vitals."
     />
     <link rel="canonical" href="https://lelyaler.github.io/Portfolio/" />
     <link rel="alternate" hreflang="ru" href="https://lelyaler.github.io/Portfolio/?lang=ru" />
@@ -65,25 +63,25 @@
     <link rel="alternate" hreflang="x-default" href="https://lelyaler.github.io/Portfolio/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://lelyaler.github.io/Portfolio/" />
-    <meta property="og:title" content="Валерия Чернявская - WordPress &amp; Frontend Developer Portfolio" />
+    <meta property="og:title" content="Валерия Чернявская - Full-Stack WordPress Developer Portfolio" />
     <meta
       property="og:description"
-      content="Портфолио WordPress &amp; Frontend-разработчика. Разработка кастомных тем и плагинов на PHP, Gutenberg, WooCommerce, Core Web Vitals и интерактивные интерфейсы."
+      content="Портфолио Full-Stack WordPress разработчика. Кастомные темы и плагины на PHP, нативный Gutenberg, WooCommerce, REST API, безопасность и оптимизация Core Web Vitals."
     />
     <meta property="og:image" content="https://lelyaler.github.io/Portfolio/images/og-preview.png" />
-    <meta property="og:image:width" content="1381" />
-    <meta property="og:image:height" content="868" />
-    <meta property="og:image:alt" content="Валерия Чернявская - WordPress &amp; Frontend Developer Portfolio" />
-    <meta property="og:site_name" content="Валерия Чернявская - WordPress &amp; Frontend Developer" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Валерия Чернявская - Full-Stack WordPress Developer Portfolio" />
+    <meta property="og:site_name" content="Валерия Чернявская - Full-Stack WordPress Developer" />
     <meta property="og:locale" content="ru_RU" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://lelyaler.github.io/Portfolio/" />
-    <meta name="twitter:title" content="Валерия Чернявская - WordPress &amp; Frontend Developer Portfolio" />
+    <meta name="twitter:title" content="Валерия Чернявская - Full-Stack WordPress Developer Portfolio" />
     <meta
       name="twitter:description"
-      content="Портфолио WordPress &amp; Frontend-разработчика. Разработка кастомных тем и плагинов на PHP, Gutenberg, WooCommerce, Core Web Vitals и интерактивные интерфейсы."
+      content="Портфолио Full-Stack WordPress разработчика. Кастомные темы и плагины на PHP, нативный Gutenberg, WooCommerce, REST API, безопасность и оптимизация Core Web Vitals."
     />
     <meta name="twitter:image" content="https://lelyaler.github.io/Portfolio/images/og-preview.png" />
     <meta name="theme-color" content="#171717" />
@@ -95,9 +93,9 @@
         "@type": "Person",
         "name": "Валерия Чернявская",
         "alternateName": "Valeriya Cherniavskaya",
-        "jobTitle": "WordPress & Frontend Developer",
+        "jobTitle": "Full-Stack WordPress Developer",
         "url": "https://lelyaler.github.io/Portfolio/",
-        "image": "https://lelyaler.github.io/Portfolio/images/developer-illustration.webp",
+        "image": "https://lelyaler.github.io/Portfolio/images/og-preview.png",
         "sameAs": [
           "https://github.com/Lelyaler",
           "https://t.me/lelyaler",
@@ -113,6 +111,7 @@
           "REST API",
           "Core Web Vitals",
           "Technical SEO",
+          "Cloudflare",
           "Docker"
         ]
       }
@@ -189,14 +188,14 @@
       <main>
         <section class="information hero-living-section">
           <div class="hero-heading-container">
-            <h1 class="hero-heading-bg" id="heroTitle">Hi, I'm Lera</h1>
+            <h1 class="hero-heading-bg" id="heroTitle">Hi, I'm Lera<span class="visually-hidden"> — Full-Stack WordPress Developer</span></h1>
           </div>
 
           <div class="hero-portrait-wrap" id="magnetWrap">
             <div class="hero-portrait-inner fade-in" id="magnetInner" style="--fade-y: 30px;" data-delay="600">
               <img
                 id="faceFallback"
-                src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261031_040619_2f6f349e-a4a7-40db-8e9b-03b6acd8b99a.png&w=480&q=85"
+                src="./images/face/rest-480.webp"
                 alt="Portrait"
                 width="400"
                 height="400"
@@ -229,7 +228,7 @@
             <div class="information__about">
               <p class="information__subtitle">
                 <span class="information__subtitle-prefix" data-i18n="hero.subtitlePrefix">Я -</span>
-                <span class="information__subtitle-text"></span><span class="pipe">|</span>
+                <span class="information__subtitle-text">Full-Stack WordPress Developer</span><span class="pipe">|</span>
               </p>
             </div>
           </div>
@@ -238,38 +237,38 @@
         <section id="about" class="about">
           <div class="about__main">
             <h2 class="title" data-splitting="chars" data-i18n="about.title">Обо мне</h2>
-            <p class="about__description" data-splitting="words" data-i18n="about.p1">
-              WordPress &amp; Frontend Developer с 4+ годами коммерческого опыта (продуктовая разработка в iGaming и клиентские проекты). Разрабатываю кастомные темы и интерфейсы (PHP, HTML5, CSS3, JavaScript) без тяжелых визуальных конструкторов, интернет-магазины на WooCommerce и блоки Gutenberg. Проектирую решения с упором на производительность: сокращаю LCP, устраняю сдвиги вёрстки (CLS) и оптимизирую Core Web Vitals.
+            <p class="about__description" data-splitting="words" data-i18n="about.p1" data-i18n-html="true">
+              <strong>Full-Stack WordPress Developer</strong> с <strong>4 годами коммерческого опыта</strong> (iGaming-продукт и фриланс с 2022 года). Пишу кастомные темы, плагины и интеграции на <strong>PHP (ООП, PSR-4, REST API)</strong> без конструкторов, магазины на <strong>WooCommerce (HPOS)</strong> и блоки <strong>Gutenberg (Block API, ACF Pro)</strong> — с упором на безопасность и <strong>Core Web Vitals</strong>.
             </p>
             <p class="about__description" data-splitting="words" data-i18n="about.p2" data-i18n-html="true">
-              Работала в <strong>MaxBitSolution (iGaming, резидент ПВТ Беларуси)</strong>. Плотно взаимодействовала с SEO-командой: оперативно устраняла баги и критические ошибки, влияющие на ранжирование и индексацию (среднее время решения: 2–4 часа). Разрабатывала кастомные модули, создавала блоки Gutenberg на ACF Pro, специализированные плагины под бизнес-задачи и внедряла семантическую микроразметку Schema.org (JSON-LD).
+              Работала в <strong>MaxBitSolution (iGaming, ПВТ Беларуси)</strong> в связке с SEO-командой: закрывала критические баги индексации и ранжирования за <strong>2–4 часа</strong>, разрабатывала кастомные плагины, блоки Gutenberg на ACF Pro и микроразметку <strong>Schema.org (JSON-LD)</strong>.
             </p>
-            <p class="about__description" data-splitting="words" data-i18n="about.p3">
-              Параллельно разрабатываю клиентские проекты под ключ. В работе делаю упор на современную AI-driven разработку: Claude Code и автономные AI-агенты у меня часть ежедневного процесса — от проектирования прототипов и генерации бойлерплейта до статического анализа и тестов. При этом архитектуру решений проектирую сама, а окончательный код лично проверяю, валидирую и тестирую перед отправкой в продакшн. Обеспечиваю полный цикл запуска: от сборки на Vite/Webpack до контейнеризации в Docker и деплоя на VPS (Linux/SSH, SSL, DNS).
+            <p class="about__description" data-splitting="words" data-i18n="about.p3" data-i18n-html="true">
+              Параллельно веду клиентские проекты под ключ. В ежедневной работе использую <strong>Claude Code</strong> и AI-агентов для прототипирования, бойлерплейта и проверок, при этом архитектуру проектирую сама и лично валидирую весь код. Закрываю полный цикл запуска: <strong>Vite/Webpack</strong>, <strong>Docker</strong> и деплой на <strong>VPS (Linux/SSH, SSL, DNS)</strong>.
             </p>
             <div class="about__competencies">
               <div class="about__competency-card">
                 <h3 class="about__competency-title" data-i18n="about.comp1Title">Кастомный WordPress &amp; PHP</h3>
                 <p class="about__competency-desc" data-i18n="about.comp1Desc">
-                  Разработка тем и плагинов с нуля на PHP, использование хуков и фильтров, кастомные REST API эндпоинты.
+                  Темы и плагины с нуля (ООП, PSR-4, хуки/фильтры), кастомные REST API эндпоинты, интеграция внешних API и платёжек, безопасность WP (nonce, $wpdb->prepare, санитизация).
                 </p>
               </div>
               <div class="about__competency-card">
-                <h3 class="about__competency-title" data-i18n="about.comp2Title">Gutenberg &amp; Админка</h3>
+                <h3 class="about__competency-title" data-i18n="about.comp2Title">Gutenberg (Block API) &amp; Админка</h3>
                 <p class="about__competency-desc" data-i18n="about.comp2Desc">
-                  Создание кастомных блоков и паттернов Gutenberg на ACF Pro. Настройка удобного и интуитивного интерфейса редактирования для контент-менеджеров без участия разработчика.
+                  Нативные блоки Gutenberg (Block API v3) и гибкие паттерны на ACF Pro. Проектирование удобной админ-панели, чтобы контент-команда собирала страницы без риска сломать вёрстку.
                 </p>
               </div>
               <div class="about__competency-card">
-                <h3 class="about__competency-title" data-i18n="about.comp3Title">Mobile-First &amp; Вёрстка</h3>
+                <h3 class="about__competency-title" data-i18n="about.comp3Title">Frontend, Performance &amp; CWV</h3>
                 <p class="about__competency-desc" data-i18n="about.comp3Desc">
-                  Адаптивная семантическая вёрстка под мобильный трафик (90%+). Отдаю предпочтение чистому CSS3 и нативному JS для максимальной скорости и отсутствия лишнего оверхеда, а при необходимости под требования проекта использую SCSS, Tailwind CSS и методологию БЭМ.
+                  Mobile-First (90%+ трафика), чистый CSS3 и JavaScript (ES6+) без лишнего оверхеда, SCSS, Tailwind CSS и БЭМ. Оптимизация критического рендеринга, LCP, INP и CLS.
                 </p>
               </div>
               <div class="about__competency-card">
-                <h3 class="about__competency-title" data-i18n="about.comp4Title">Деплой, Хостинг &amp; SEO</h3>
+                <h3 class="about__competency-title" data-i18n="about.comp4Title">Деплой, Кэширование &amp; SEO</h3>
                 <p class="about__competency-desc" data-i18n="about.comp4Desc">
-                  Подбор и управление DNS, SSL-сертификаты, деплой на VPS (Linux/SSH), контейнеризация в Docker, техническое SEO и микроразметка Schema.org.
+                  VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, кэширование (Transients / Object Cache), DNS/SSL, zero-downtime миграции, техническое SEO и Schema.org JSON-LD.
                 </p>
               </div>
             </div>
@@ -278,286 +277,157 @@
         <section id="skills" class="skills">
           <div class="skills__inner">
             <h2 class="title" data-splitting="chars" data-i18n="skills.title">Навыки</h2>
-            
+
             <ul class="skills__list">
+              <!-- Row 1: Core WordPress & Backend -->
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/html.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">HTML5</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/css.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">CSS3</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/javascript.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">JavaScript</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/php.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="60"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">PHP</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/wordpress.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/wordpress.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">WordPress</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/woocommerce.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/php.svg" alt="" aria-hidden="true" width="60" height="60" loading="lazy" />
+                  <span class="skills__item-title">PHP</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/woocommerce.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">WooCommerce</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/acf.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="60"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">ACF Pro</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/gutenberg.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="60"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">Gutenberg</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/mysql.svg?v=2"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/mysql.svg?v=2" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">MySQL</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/rest-api.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/rest-api.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">REST API</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/sass.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/composer.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Composer / PSR-4</span>
+                </div>
+              </li>
+
+              <!-- Row 2: WP Ecosystem, SEO, Cloudflare & AI -->
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/gutenberg.svg" alt="" aria-hidden="true" width="60" height="60" loading="lazy" />
+                  <span class="skills__item-title">Gutenberg</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/acf.svg" alt="" aria-hidden="true" width="60" height="60" loading="lazy" />
+                  <span class="skills__item-title">ACF Pro</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/seo.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Technical SEO</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/cloudflare.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Cloudflare</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/ai.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Claude Code</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/javascript.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">JavaScript</span>
+                </div>
+              </li>
+
+              <!-- Row 3: Frontend & UI -->
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/html.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">HTML5</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/css.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">CSS3</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/sass.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">Sass</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/tailwind.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/tailwind.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">Tailwind</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/gsap.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/gsap.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">GSAP</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/git.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">Git</span>
+                  <img class="skills__item-img" src="./images/figma.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Figma</span>
                 </div>
               </li>
+
+              <!-- Row 4: DevOps & Tooling -->
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/docker.svg?v=2"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/docker.svg?v=2" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">Docker</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/linux.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/linux.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">Linux / SSH</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/vite.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">Vite</span>
+                  <img class="skills__item-img" src="./images/git.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Git</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/webpack.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">Webpack</span>
-                </div>
-              </li>
-              <li class="skills__list-item">
-                <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/gitlab.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
+                  <img class="skills__item-img" src="./images/gitlab.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
                   <span class="skills__item-title">GitLab CI</span>
                 </div>
               </li>
               <li class="skills__list-item">
                 <div class="skills__list-item-inner">
-                  <img
-                    class="skills__item-img"
-                    src="./images/figma.svg"
-                    alt=""
-                    aria-hidden="true"
-                    width="60"
-                    height="62"
-                    loading="lazy"
-                  />
-                  <span class="skills__item-title">Figma</span>
+                  <img class="skills__item-img" src="./images/vite.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Vite</span>
+                </div>
+              </li>
+              <li class="skills__list-item">
+                <div class="skills__list-item-inner">
+                  <img class="skills__item-img" src="./images/webpack.svg" alt="" aria-hidden="true" width="60" height="62" loading="lazy" />
+                  <span class="skills__item-title">Webpack</span>
                 </div>
               </li>
             </ul>
@@ -568,638 +438,705 @@
             <h2 class="title" data-splitting="chars" data-i18n="projects.title">Проекты</h2>
           </div>
 
-          <div class="wp-solutions__tabs" role="tablist" aria-label="Категории проектов" data-i18n-attr="aria-label:projects.tabsAria">
-            <button class="wp-tab-btn is-active" type="button" role="tab" aria-selected="true" data-filter="frontend">
-              <span data-i18n="projects.filterFrontend">Фронтенд &amp; Интерфейсы</span>
-              <span class="wp-tab-btn__count">14</span>
-            </button>
-            <button class="wp-tab-btn" type="button" role="tab" aria-selected="false" data-filter="wordpress">
-              <span data-i18n="projects.filterWordpress">WordPress (Темы &amp; Плагины)</span>
-              <span class="wp-tab-btn__count">7</span>
-            </button>
-          </div>
-
-          <div class="wp-solutions__grid">
-            <!-- SpinPulse Gaming Lobby -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/SpinPulse/" target="_blank" rel="noopener noreferrer" aria-label="SpinPulse Gaming Lobby Live Demo">
-                <img class="wp-card__preview-img" src="./images/SpinPulse.webp" alt="SpinPulse" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.spinpulse.badge">iGaming / Casino Lobby</span>
-                <span class="wp-card__feature">Web Audio API</span>
+          <!-- === ГРУППА 1: WORDPRESS & ИНЖЕНЕРНЫЕ РЕШЕНИЯ === -->
+          <div class="projects-group" id="projects-wordpress">
+            <div class="projects-group__header">
+              <div class="projects-group__title-row">
+                <h3 class="projects-group__title" data-i18n="projects.groupWpTitle">WordPress &amp; Инженерные решения</h3>
+                <span class="projects-group__count">7</span>
               </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.spinpulse.title">SpinPulse Gaming Lobby</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.spinpulse.desc">
-                Интерфейс игрового лобби онлайн-казино на чистом JavaScript (ES6+): запуск официальных демо-слотов (Pragmatic Play), живой тикер джекпотов, виртуальный кошелёк, турниры и звуковой пул Web Audio API.
+              <p class="projects-group__subtitle" data-i18n="projects.groupWpDesc">
+                Кастомные темы и плагины на PHP без конструкторов, нативный Gutenberg (Block API), WooCommerce и инструменты технического SEO/GEO.
               </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">Web Audio API</span>
-                <span class="wp-card__tag">HTML5 Canvas</span>
-                <span class="wp-card__tag">BEM</span>
-                <span class="wp-card__tag">Vite</span>
+            </div>
+
+            <div class="wp-solutions__grid">
+              <!-- SEO Sentinel — AI Search & GEO Copilot -->
+              <div class="wp-card" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/seo-sentinel" data-demo-video="./videos/seo-sentinel.mp4" data-demo-modal="./videos/seo-sentinel.mp4" aria-label="SEO Sentinel Video Demo">
+                  <img class="wp-card__preview-img" src="./images/seo-sentinel.webp" alt="SEO Sentinel AI Search &amp; GEO Copilot Preview" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge" data-i18n="projects.demoBtn">▶ Видео-демо</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--ai" data-i18n="projects.cards.seoSentinel.badge">AI / GEO / SEO</span>
+                  <span class="wp-card__feature">PHP 8.2 • Multi-Agent</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.seoSentinel.title">SEO Sentinel — AI Search &amp; GEO Copilot</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.seoSentinel.desc">
+                  Мультиагентная платформа глубокого технического аудита, анализа поисковых лидеров и Generative Engine Optimization (GEO). Оценка цитируемости нейросетями (Perplexity/ChatGPT), автогенерация Schema.org JSON-LD и аудит защищённых ресурсов и HTTP-заголовков.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">PHP 8.2</span>
+                  <span class="wp-card__tag">PSR-4</span>
+                  <span class="wp-card__tag">GEO / AI Search</span>
+                  <span class="wp-card__tag">Schema.org JSON-LD</span>
+                  <span class="wp-card__tag">Technical Audit</span>
+                  <span class="wp-card__tag">Agentic Engineering</span>
+                </div>
+                <div class="wp-card__actions">
+                  <button class="link button button-yellow" type="button" data-demo-modal="./videos/seo-sentinel.mp4" data-i18n="projects.demoBtn">▶ Видео-демо</button>
+                  <a class="link button" href="https://github.com/Lelyaler/seo-sentinel" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
               </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/SpinPulse/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/SpinPulse" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+
+              <!-- MultiGEO & Multi-Site Engine -->
+              <div class="wp-card" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/wp-multigeo-engine" data-demo-video="./videos/multigeo-engine.mp4" data-demo-modal="./videos/multigeo-engine.mp4" aria-label="MultiGEO &amp; Multi-Site Engine Video Demo">
+                  <img class="wp-card__preview-img" src="./images/plugin-multigeo.webp" alt="MultiGEO &amp; Multi-Site Engine Admin Preview" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge" data-i18n="projects.demoBtn">▶ Видео-демо</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--multigeo" data-i18n="projects.cards.multigeo.badge">MultiGEO / Multi-Site</span>
+                  <span class="wp-card__feature">REST API Core</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.multigeo.title">MultiGEO &amp; Multi-Site Engine</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.multigeo.desc">
+                  Модуль мультиязычной и мультирегиональной локализации для международных веб-сеток. Автоматическое клонирование и синхронизация посадочных страниц под целевые ГЕО, управление canonical и hreflang под требования поисковых систем (Google/Yandex) и защищённый REST API.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">PHP</span>
+                  <span class="wp-card__tag">REST API</span>
+                  <span class="wp-card__tag">ACF Pro Sync</span>
+                  <span class="wp-card__tag">Hreflang</span>
+                  <span class="wp-card__tag">Multi-Site</span>
+                </div>
+                <div class="wp-card__actions">
+                  <button class="link button button-yellow" type="button" data-demo-modal="./videos/multigeo-engine.mp4" data-i18n="projects.demoBtn">▶ Видео-демо</button>
+                  <a class="link button" href="https://github.com/Lelyaler/wp-multigeo-engine" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Sneakmax WooCommerce Theme -->
+              <div class="wp-card" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/sneakmax-woocommerce" data-demo-video="./videos/sneakmax-woocommerce.mp4" data-demo-modal="./videos/sneakmax-woocommerce.mp4" aria-label="Sneakmax WooCommerce Theme Video Demo">
+                  <img class="wp-card__preview-img" src="./images/sneakmax.webp" alt="Sneakmax WooCommerce Theme" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge" data-i18n="projects.demoBtn">▶ Видео-демо</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--woo" data-i18n="projects.cards.sneakmaxTheme.badge">WooCommerce</span>
+                  <span class="wp-card__feature">HPOS Ready</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.sneakmaxTheme.title">Sneakmax WooCommerce Theme</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.sneakmaxTheme.desc">
+                  Полнофункциональная кастомная тема для WooCommerce на чистом PHP без Elementor. Поддержка High-Performance Order Storage (HPOS), динамический AJAX-каталог товаров с фильтрацией цен на лету и модальный просмотр.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">WordPress</span>
+                  <span class="wp-card__tag">WooCommerce</span>
+                  <span class="wp-card__tag">HPOS Ready</span>
+                  <span class="wp-card__tag">AJAX Catalog</span>
+                  <span class="wp-card__tag">PHP</span>
+                </div>
+                <div class="wp-card__actions">
+                  <button class="link button button-yellow" type="button" data-demo-modal="./videos/sneakmax-woocommerce.mp4" data-i18n="projects.demoBtn">▶ Видео-демо</button>
+                  <a class="link button" href="https://github.com/Lelyaler/sneakmax-woocommerce" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Legal Corporate Theme -->
+              <div class="wp-card" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/legal-wordpress" data-demo-video="./videos/legal-gutenberg.mp4" data-demo-modal="./videos/legal-gutenberg.mp4" aria-label="Legal Corporate Theme Video Demo">
+                  <img class="wp-card__preview-img" src="./images/legal.webp" alt="Legal Corporate Theme" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge" data-i18n="projects.demoBtn">▶ Видео-демо</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.legalTheme.badge">Gutenberg Тема</span>
+                  <span class="wp-card__feature">Block API</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.legalTheme.title">Legal Corporate Theme</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.legalTheme.desc">
+                  Корпоративная тема на 6 нативных Gutenberg-блоках (Block API) с поддержкой прямого inline-редактирования RichText на странице, слайдерами отзывов Swiper и автоматической JSON-LD микроразметкой Schema.org.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">WordPress</span>
+                  <span class="wp-card__tag">Block API</span>
+                  <span class="wp-card__tag">Gutenberg</span>
+                  <span class="wp-card__tag">JSON-LD Schema</span>
+                  <span class="wp-card__tag">PHP</span>
+                </div>
+                <div class="wp-card__actions">
+                  <button class="link button button-yellow" type="button" data-demo-modal="./videos/legal-gutenberg.mp4" data-i18n="projects.demoBtn">▶ Видео-демо</button>
+                  <a class="link button" href="https://github.com/Lelyaler/legal-wordpress" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Custom Meta Tags Manager -->
+              <div class="wp-card" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/custom-meta-tags-manager" data-demo-video="./videos/meta-tags-manager.mp4" data-demo-modal="./videos/meta-tags-manager.mp4" aria-label="Custom Meta Tags Manager Video Demo">
+                  <img class="wp-card__preview-img" src="./images/plugin-meta-tags.webp" alt="Custom Meta Tags Manager Admin Preview" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge" data-i18n="projects.demoBtn">▶ Видео-демо</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--seo" data-i18n="projects.cards.metaTags.badge">SEO-плагин</span>
+                  <span class="wp-card__feature">Schema &amp; OpenGraph</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.metaTags.title">Custom Meta Tags Manager</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.metaTags.desc">
+                  Плагин технического SEO и микроразметки. Управление директивами индексации (noindex/follow), canonical, hreflang, OpenGraph, Twitter Cards и генерация валидного JSON-LD через хук wp_head.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">WordPress Plugin</span>
+                  <span class="wp-card__tag">PHP</span>
+                  <span class="wp-card__tag">SEO</span>
+                  <span class="wp-card__tag">OpenGraph</span>
+                  <span class="wp-card__tag">JSON-LD</span>
+                </div>
+                <div class="wp-card__actions">
+                  <button class="link button button-yellow" type="button" data-demo-modal="./videos/meta-tags-manager.mp4" data-i18n="projects.demoBtn">▶ Видео-демо</button>
+                  <a class="link button" href="https://github.com/Lelyaler/custom-meta-tags-manager" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- WP Cookie Notice -->
+              <div class="wp-card" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/wp-cookie-notice" data-demo-video="./videos/wp-cookie-notice.mp4" data-demo-modal="./videos/wp-cookie-notice.mp4" aria-label="WP Cookie Notice Video Demo">
+                  <img class="wp-card__preview-img" src="./images/plugin-cookie-notice.webp" alt="WP Cookie Notice Admin Preview" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge" data-i18n="projects.demoBtn">▶ Видео-демо</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--plugin" data-i18n="projects.cards.cookieNotice.badge">Плагин WP</span>
+                  <span class="wp-card__feature">~1.2 KB Vanilla JS</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.cookieNotice.title">WP Cookie Notice</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.cookieNotice.desc">
+                  Легковесный плагин предупреждения о куках (GDPR). Страница настроек на нативном WordPress Settings API, встроенный wp-color-picker, чистый Vanilla JS (~1.2 КБ) и нулевой сдвиг макета (CLS).
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">Plugin API</span>
+                  <span class="wp-card__tag">PHP</span>
+                  <span class="wp-card__tag">Settings API</span>
+                  <span class="wp-card__tag">Vanilla JS</span>
+                  <span class="wp-card__tag">CSS3</span>
+                </div>
+                <div class="wp-card__actions">
+                  <button class="link button button-yellow" type="button" data-demo-modal="./videos/wp-cookie-notice.mp4" data-i18n="projects.demoBtn">▶ Видео-демо</button>
+                  <a class="link button" href="https://github.com/Lelyaler/wp-cookie-notice" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Cyberpunk Promo Theme -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="wordpress">
+                <a class="wp-card__preview" href="https://github.com/Lelyaler/Cyberpunk-wordpress" target="_blank" rel="noopener noreferrer" aria-label="Cyberpunk Promo Theme GitHub Repository">
+                  <img class="wp-card__preview-img" src="./images/Cyberpunk.webp" alt="Cyberpunk Promo Theme" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">GitHub ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.cyberpunkTheme.badge">Кастомная тема</span>
+                  <span class="wp-card__feature">98+ PageSpeed</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.cyberpunkTheme.title">Cyberpunk Promo Theme</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.cyberpunkTheme.desc">
+                  Кастомная тема WordPress с чистой архитектурой шаблонов на PHP без конструкторов (Elementor). Кастомайзер темы (WP Theme Customizer) для изменения цветов из админки, гибкие поля ACF Pro с автосинхронизацией Local JSON и 98+ PageSpeed.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">WordPress</span>
+                  <span class="wp-card__tag">PHP</span>
+                  <span class="wp-card__tag">ACF Pro</span>
+                  <span class="wp-card__tag">Customizer API</span>
+                  <span class="wp-card__tag">WebP</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://github.com/Lelyaler/Cyberpunk-wordpress" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
               </div>
             </div>
 
-            <!-- NOVA Pay Fintech Landing -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Nova-pay/" target="_blank" rel="noopener noreferrer" aria-label="NOVA Pay Fintech Landing Live Demo">
-                <img class="wp-card__preview-img" src="./images/nova-fintech.webp" alt="NOVA Pay" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.nova.badge">Fintech / UI</span>
-                <span class="wp-card__feature">Dark Theme UI</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.nova.title">NOVA Pay Fintech Landing</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.nova.desc">
-                Современный посадочный интерфейс финтех-сервиса с тёмной темой, интерактивной визуализацией платёжных карт и микроанимациями UI-компонентов.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">Vite</span>
-                <span class="wp-card__tag">Mobile-First</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Nova-pay/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Nova-pay" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Cyberpunk Promo -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Cyberpunk-only-html-css-js-/" target="_blank" rel="noopener noreferrer" aria-label="Cyberpunk Promo Live Demo">
-                <img class="wp-card__preview-img" src="./images/Cyberpunk.webp" alt="Cyberpunk Promo" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.cyberpunkFrontend.badge">Promo / Анимации</span>
-                <span class="wp-card__feature">Parallax Swiper</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.cyberpunkFrontend.title">Cyberpunk Promo</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.cyberpunkFrontend.desc">
-                Промо-лендинг с неоновым киберпанк-интерфейсом: кастомные параллакс-слайдеры Swiper, интерактивные формы, звуковые эффекты и адаптивная семантическая вёрстка по БЭМ.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">Swiper</span>
-                <span class="wp-card__tag">Canvas</span>
-                <span class="wp-card__tag">BEM</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Cyberpunk-only-html-css-js-/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Cyberpunk-only-html-css-js-" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- GameVault Portal -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/GameVault/" target="_blank" rel="noopener noreferrer" aria-label="GameVault Portal Live Demo">
-                <img class="wp-card__preview-img" src="./images/game-vault.webp" alt="GameVault Portal" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.gamevault.badge">Gaming Community</span>
-                <span class="wp-card__feature">Dynamic Catalog</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.gamevault.title">GameVault Portal</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.gamevault.desc">
-                Каталог и комьюнити-хаб для геймеров с динамическим каталогом релизов, карточками игровых серверов и неоновым визуальным стилем.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">CSS Flexbox/Grid</span>
-                <span class="wp-card__tag">BEM</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/GameVault/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/GameVault" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Crypto-sticky Platform -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/crypto-sticky/" target="_blank" rel="noopener noreferrer" aria-label="Crypto-sticky Platform Live Demo">
-                <img class="wp-card__preview-img" src="./images/pg.webp" alt="Crypto-sticky" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.cryptosticky.badge">Scroll Experience</span>
-                <span class="wp-card__feature">Sticky Motion</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.cryptosticky.title">Crypto-sticky Platform</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.cryptosticky.desc">
-                Интерфейс крипто-платформы с фиксацией секций при скролле (sticky scroll experience), интерактивными таблицами курсов и анимацией переходов.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">CSS Sticky</span>
-                <span class="wp-card__tag">JavaScript</span>
-                <span class="wp-card__tag">CSS3 Animations</span>
-                <span class="wp-card__tag">BEM</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/crypto-sticky/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/crypto-sticky" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Techwear Store -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/techwear-store/" target="_blank" rel="noopener noreferrer" aria-label="Techwear Store Live Demo">
-                <img class="wp-card__preview-img" src="./images/techwear.webp" alt="Techwear Store" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.techwear.badge">E-Commerce UI</span>
-                <span class="wp-card__feature">Lookbook Slider</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.techwear.title">Techwear Store</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.techwear.desc">
-                Концепт интернет-магазина технологичной одежды с асимметричной типографикой, фильтрами категорий и интерактивной галереей лукбука.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">React</span>
-                <span class="wp-card__tag">TypeScript</span>
-                <span class="wp-card__tag">Vite</span>
-                <span class="wp-card__tag">Web Audio API</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/techwear-store/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/techwear-store" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Cybersecurity Operations Center -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Security-Operations/" target="_blank" rel="noopener noreferrer" aria-label="Cybersecurity Operations Center Live Demo">
-                <img class="wp-card__preview-img" src="./images/Security-Operations.webp" alt="Cybersecurity Operations Center" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.security.badge">React &amp; TypeScript</span>
-                <span class="wp-card__feature">Recharts Analytics</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.security.title">Cybersecurity Operations Center</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.security.desc">
-                Панель мониторинга сетевой безопасности и сетевого трафика на React и TypeScript с интерактивными графиками Recharts, фильтрацией инцидентов и аналитикой в реальном времени.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">React</span>
-                <span class="wp-card__tag">TypeScript</span>
-                <span class="wp-card__tag">Recharts</span>
-                <span class="wp-card__tag">REST API</span>
-                <span class="wp-card__tag">Vite</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Security-Operations/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Security-Operations" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Sneakmax Sneaker Store -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Sneakmax/" target="_blank" rel="noopener noreferrer" aria-label="Sneakmax Sneaker Store Live Demo">
-                <img class="wp-card__preview-img" src="./images/sneakmax.webp" alt="Sneakmax Sneaker Store" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.sneakmaxFrontend.badge">E-Commerce / Quiz</span>
-                <span class="wp-card__feature">noUiSlider Filter</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.sneakmaxFrontend.title">Sneakmax Sneaker Store</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.sneakmaxFrontend.desc">
-                Фронтенд интернет-магазина обуви: интерактивный квиз подбора кроссовок, динамическая фильтрация цены на noUiSlider, модальное быстрое превью и корзина.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">Swiper</span>
-                <span class="wp-card__tag">noUiSlider</span>
-                <span class="wp-card__tag">BEM</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Sneakmax/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Sneakmax" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/link/" target="_blank" rel="noopener noreferrer" aria-label="LinkFlow Platform Live Demo">
-                <img class="wp-card__preview-img" src="./images/linkflow.webp" alt="LinkFlow" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.linkflow.badge">SaaS / Enterprise UI</span>
-                <span class="wp-card__feature">98 Mobile Perf</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.linkflow.title">LinkFlow Platform</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.linkflow.desc">
-                Многостраничный enterprise-лендинг платформы оркестрации сигналов и рабочих процессов: бесшовный canvas-бумеранг 30 FPS, методология БЭМ, модульный SCSS, чистый JS и производительность 98+ в Google Lighthouse.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">BEM</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">HTML5 Canvas</span>
-                <span class="wp-card__tag">Web Vitals</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/link/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/link" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Edufree EdTech Landing -->
-            <div class="wp-card" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/tailwind-site/" target="_blank" rel="noopener noreferrer" aria-label="Edufree EdTech Landing Live Demo">
-                <img class="wp-card__preview-img" src="./images/Edufree.webp" alt="Edufree EdTech Landing" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.edufree.badge">Tailwind CSS</span>
-                <span class="wp-card__feature">Core Web Vitals</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.edufree.title">Edufree EdTech Landing</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.edufree.desc">
-                Адаптивный лендинг образовательной платформы на Tailwind CSS с интерактивной фильтрацией курсов и оптимизацией Core Web Vitals.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">Tailwind CSS</span>
-                <span class="wp-card__tag">HTML5</span>
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">Vite</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/tailwind-site/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/tailwind-site" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Legal Services -->
-            <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Legal-website/" target="_blank" rel="noopener noreferrer" aria-label="Legal Services Live Demo">
-                <img class="wp-card__preview-img" src="./images/legal.webp" alt="Legal Services" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.legalFrontend.badge">Корпоративный сайт</span>
-                <span class="wp-card__feature">Swiper &amp; FAQ</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.legalFrontend.title">Legal Services</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.legalFrontend.desc">
-                Корпоративный сайт юридической компании: адаптивная семантическая вёрстка по БЭМ, слайдер отзывов Swiper, аккордеон FAQ и модальные формы заявок.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">Swiper</span>
-                <span class="wp-card__tag">HTML5</span>
-                <span class="wp-card__tag">BEM</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Legal-website/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Legal-website" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- 505: Survive Game Landing -->
-            <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/505/?lang=ENG" target="_blank" rel="noopener noreferrer" aria-label="Survive at all costs (505) Live Demo">
-                <img class="wp-card__preview-img" src="./images/5051.webp" alt="Survive at all costs (505)" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.survive505.badge">Gaming / Promo</span>
-                <span class="wp-card__feature">Multilingual UI</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.survive505.title">Survive at all costs (505)</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.survive505.desc">
-                Промо-лендинг для ПК-игры в жанре survival с переключением языков (ENG/RU), интерактивным блоком системных требований, аккордеонами и адаптивной семантической вёрсткой.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">SCSS</span>
-                <span class="wp-card__tag">Multilingual</span>
-                <span class="wp-card__tag">BEM</span>
-                <span class="wp-card__tag">Responsive</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/505/?lang=ENG" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/505" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- 2rism Travel Discovery Platform -->
-            <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Travel-website/" target="_blank" rel="noopener noreferrer" aria-label="2rism Travel Platform Live Demo">
-                <img class="wp-card__preview-img" src="./images/Travel.webp" alt="2rism Travel Platform" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.travel.badge">Travel / Booking</span>
-                <span class="wp-card__feature">Autocomplete Search</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.travel.title">2rism Travel Platform</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.travel.desc">
-                Интерфейс платформы для путешествий и бронирования с автозаполнением поиска направлений (AutoComplete.js), кастомными селектами и адаптивной сеткой отелей и туров.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">AutoComplete.js</span>
-                <span class="wp-card__tag">CSS3 Flexbox</span>
-                <span class="wp-card__tag">Custom Select</span>
-                <span class="wp-card__tag">Mobile-First</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Travel-website/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Travel-website" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- House of Gambling -->
-            <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
-              <a class="wp-card__preview" href="https://lelyaler.github.io/Animation-web/" target="_blank" rel="noopener noreferrer" aria-label="House of Gambling Live Demo">
-                <img class="wp-card__preview-img" src="./images/animation.webp" alt="House of Gambling" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">Live Demo ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge wp-card__badge--igaming" data-i18n="projects.cards.animation.badge">iGaming / Анимации</span>
-                <span class="wp-card__feature">CSS Animations</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.animation.title">House of Gambling</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.animation.desc">
-                Промо-лендинг для iGaming и партнёрских программ с плавной CSS-анимацией слота, интерактивным калькулятором дохода и мультиязычностью.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">HTML5</span>
-                <span class="wp-card__tag">CSS3 Animations</span>
-                <span class="wp-card__tag">JavaScript (ES6+)</span>
-                <span class="wp-card__tag">Mobile-First</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://lelyaler.github.io/Animation-web/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
-                <a class="link button" href="https://github.com/Lelyaler/Animation-web" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Cyberpunk Promo Theme -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/Cyberpunk-wordpress" target="_blank" rel="noopener noreferrer" aria-label="Cyberpunk Promo Theme GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/Cyberpunk.webp" alt="Cyberpunk Promo Theme" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.cyberpunkTheme.badge">Кастомная тема</span>
-                <span class="wp-card__feature">98+ PageSpeed</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.cyberpunkTheme.title">Cyberpunk Promo Theme</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.cyberpunkTheme.desc">
-                Кастомная тема WordPress с чистой архитектурой шаблонов на PHP без конструкторов (Elementor). Кастомайзер темы (WP Theme Customizer) для изменения цветов из админки, гибкие поля ACF Pro с автосинхронизацией Local JSON и 98+ PageSpeed.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">WordPress</span>
-                <span class="wp-card__tag">PHP</span>
-                <span class="wp-card__tag">ACF Pro</span>
-                <span class="wp-card__tag">Customizer API</span>
-                <span class="wp-card__tag">WebP</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/Cyberpunk-wordpress" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Sneakmax WooCommerce Theme -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/sneakmax-woocommerce" target="_blank" rel="noopener noreferrer" aria-label="Sneakmax WooCommerce Theme GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/sneakmax.webp" alt="Sneakmax WooCommerce Theme" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge wp-card__badge--woo" data-i18n="projects.cards.sneakmaxTheme.badge">WooCommerce</span>
-                <span class="wp-card__feature">HPOS Ready</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.sneakmaxTheme.title">Sneakmax WooCommerce Theme</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.sneakmaxTheme.desc">
-                Полнофункциональная кастомная тема для WooCommerce на чистом PHP без Elementor. Поддержка High-Performance Order Storage (HPOS), динамический AJAX-каталог товаров с фильтрацией цен на лету и модальный просмотр.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">WordPress</span>
-                <span class="wp-card__tag">WooCommerce</span>
-                <span class="wp-card__tag">HPOS Ready</span>
-                <span class="wp-card__tag">AJAX Catalog</span>
-                <span class="wp-card__tag">PHP</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/sneakmax-woocommerce" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Legal Corporate Theme -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/legal-wordpress" target="_blank" rel="noopener noreferrer" aria-label="Legal Corporate Theme GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/legal.webp" alt="Legal Corporate Theme" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge" data-i18n="projects.cards.legalTheme.badge">Gutenberg Тема</span>
-                <span class="wp-card__feature">Block API</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.legalTheme.title">Legal Corporate Theme</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.legalTheme.desc">
-                Корпоративная тема на 6 нативных Gutenberg-блоках (Block API) с поддержкой прямого inline-редактирования RichText на странице, слайдерами отзывов Swiper и автоматической JSON-LD микроразметкой Schema.org.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">WordPress</span>
-                <span class="wp-card__tag">Block API</span>
-                <span class="wp-card__tag">Gutenberg</span>
-                <span class="wp-card__tag">JSON-LD Schema</span>
-                <span class="wp-card__tag">PHP</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/legal-wordpress" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- WP Cookie Notice -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/wp-cookie-notice" target="_blank" rel="noopener noreferrer" aria-label="WP Cookie Notice GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/plugin-cookie-notice.webp" alt="WP Cookie Notice Admin Preview" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge wp-card__badge--plugin" data-i18n="projects.cards.cookieNotice.badge">Плагин WP</span>
-                <span class="wp-card__feature">~1.2 KB Vanilla JS</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.cookieNotice.title">WP Cookie Notice</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.cookieNotice.desc">
-                Легковесный плагин предупреждения о куках (GDPR). Страница настроек на нативном WordPress Settings API, встроенный wp-color-picker, чистый Vanilla JS (~1.2 КБ) и нулевой сдвиг макета (CLS).
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">Plugin API</span>
-                <span class="wp-card__tag">PHP</span>
-                <span class="wp-card__tag">Settings API</span>
-                <span class="wp-card__tag">Vanilla JS</span>
-                <span class="wp-card__tag">CSS3</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/wp-cookie-notice" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- Custom Meta Tags Manager -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/custom-meta-tags-manager" target="_blank" rel="noopener noreferrer" aria-label="Custom Meta Tags Manager GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/plugin-meta-tags.webp" alt="Custom Meta Tags Manager Admin Preview" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge wp-card__badge--seo" data-i18n="projects.cards.metaTags.badge">SEO-плагин</span>
-                <span class="wp-card__feature">Schema &amp; OpenGraph</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.metaTags.title">Custom Meta Tags Manager</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.metaTags.desc">
-                Плагин технического SEO и микроразметки. Управление директивами индексации (noindex/follow), canonical, hreflang, OpenGraph, Twitter Cards и генерация валидного JSON-LD через хук wp_head.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">WordPress Plugin</span>
-                <span class="wp-card__tag">PHP</span>
-                <span class="wp-card__tag">SEO</span>
-                <span class="wp-card__tag">OpenGraph</span>
-                <span class="wp-card__tag">JSON-LD</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/custom-meta-tags-manager" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- MultiGEO & Satellite Engine -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/wp-multigeo-engine" target="_blank" rel="noopener noreferrer" aria-label="MultiGEO &amp; Satellite Engine GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/plugin-multigeo.webp" alt="MultiGEO &amp; Satellite Engine Admin Preview" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge wp-card__badge--multigeo" data-i18n="projects.cards.multigeo.badge">iGaming / MultiGEO</span>
-                <span class="wp-card__feature">REST API Core</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.multigeo.title">MultiGEO &amp; Satellite Engine</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.multigeo.desc">
-                Модуль локализации и управления сателлитными сетками. Автоматическое клонирование посадочных страниц под целевые ГЕО, дифференцированная каноникализация (Googlebot vs YandexBot) и защищённый REST API для PBN.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">PHP</span>
-                <span class="wp-card__tag">REST API</span>
-                <span class="wp-card__tag">ACF Pro Sync</span>
-                <span class="wp-card__tag">Hreflang</span>
-                <span class="wp-card__tag">Bot Targeting</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/wp-multigeo-engine" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-
-            <!-- SEO Sentinel — AI Search & GEO Copilot -->
-            <div class="wp-card is-hidden" data-category="wordpress">
-              <a class="wp-card__preview" href="https://github.com/Lelyaler/seo-sentinel" target="_blank" rel="noopener noreferrer" aria-label="SEO Sentinel GitHub Repository">
-                <img class="wp-card__preview-img" src="./images/seo-sentinel.webp" alt="SEO Sentinel AI Search &amp; GEO Copilot Preview" width="480" height="270" loading="lazy" decoding="async" />
-                <div class="wp-card__preview-overlay">
-                  <span class="wp-card__preview-badge">GitHub ↗</span>
-                </div>
-              </a>
-              <div class="wp-card__header">
-                <span class="wp-card__badge wp-card__badge--ai" data-i18n="projects.cards.seoSentinel.badge">AI / GEO / SEO</span>
-                <span class="wp-card__feature">PHP 8.2 • Multi-Agent</span>
-              </div>
-              <h3 class="wp-card__title" data-i18n="projects.cards.seoSentinel.title">SEO Sentinel — AI Search &amp; GEO Copilot</h3>
-              <p class="wp-card__desc" data-i18n="projects.cards.seoSentinel.desc">
-                Мультиагентная платформа глубокого технического аудита, анализа поисковых лидеров и Generative Engine Optimization (GEO). Оценка цитируемости нейросетями (Perplexity/ChatGPT), автогенерация Schema.org JSON-LD и обход WAF/Cloudflare.
-              </p>
-              <div class="wp-card__tags">
-                <span class="wp-card__tag">PHP 8.2</span>
-                <span class="wp-card__tag">PSR-4</span>
-                <span class="wp-card__tag">GEO / AI Search</span>
-                <span class="wp-card__tag">Schema.org JSON-LD</span>
-                <span class="wp-card__tag">WAF Bypass</span>
-                <span class="wp-card__tag">Agentic Engineering</span>
-              </div>
-              <div class="wp-card__actions">
-                <a class="link button button-yellow" href="https://github.com/Lelyaler/seo-sentinel" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
-              </div>
-            </div>
-          </div>
-
-          <div class="projects__more-container">
-            <button
-              class="projects__expand-btn"
-              id="projects-expand-btn"
-              type="button"
-            >
-              <span class="projects__expand-btn-text">Показать все проекты (ещё 4)</span>
-              <svg
-                class="projects__expand-btn-icon"
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
+            <div class="projects__more-container">
+              <button
+                class="projects__expand-btn"
+                type="button"
+                aria-expanded="false"
               >
-                <polyline points="6 9 12 15 18 9"></polyline>
-              </svg>
-            </button>
+                <span class="projects__expand-btn-text">Показать остальные проекты (ещё 1)</span>
+                <svg
+                  class="projects__expand-btn-icon"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
           </div>
+
+          <!-- === ГРУППА 2: ФРОНТЕНД-ПРОЕКТЫ === -->
+          <div class="projects-group" id="projects-frontend">
+            <div class="projects-group__header">
+              <div class="projects-group__title-row">
+                <h3 class="projects-group__title" data-i18n="projects.groupFrontendTitle">Фронтенд-проекты</h3>
+                <span class="projects-group__count">14</span>
+              </div>
+              <p class="projects-group__subtitle" data-i18n="projects.groupFrontendDesc">
+                Интерактивные интерфейсы на чистом JavaScript (ES6+), SCSS и Tailwind CSS: iGaming-лобби, e-commerce каталоги и быстрые сайты с оптимизацией Core Web Vitals.
+              </p>
+            </div>
+
+            <div class="wp-solutions__grid">
+
+              <!-- SpinPulse Gaming Lobby -->
+              <div class="wp-card" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/SpinPulse/" target="_blank" rel="noopener noreferrer" aria-label="SpinPulse Gaming Lobby Live Demo">
+                  <img class="wp-card__preview-img" src="./images/SpinPulse.webp" alt="SpinPulse" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--igaming" data-i18n="projects.cards.spinpulse.badge">iGaming / Casino Lobby</span>
+                  <span class="wp-card__feature">Web Audio API</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.spinpulse.title">SpinPulse Gaming Lobby</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.spinpulse.desc">
+                  Интерфейс игрового лобби онлайн-казино на чистом JavaScript (ES6+): запуск официальных демо-слотов (Pragmatic Play), живой тикер джекпотов, виртуальный кошелёк, турниры и звуковой пул Web Audio API.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">Web Audio API</span>
+                  <span class="wp-card__tag">HTML5 Canvas</span>
+                  <span class="wp-card__tag">BEM</span>
+                  <span class="wp-card__tag">Vite</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/SpinPulse/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/SpinPulse" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- LinkFlow Platform -->
+              <div class="wp-card" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/link/" target="_blank" rel="noopener noreferrer" aria-label="LinkFlow Platform Live Demo">
+                  <img class="wp-card__preview-img" src="./images/linkflow.webp" alt="LinkFlow" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.linkflow.badge">SaaS / Enterprise UI</span>
+                  <span class="wp-card__feature">98 Mobile Perf</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.linkflow.title">LinkFlow Platform</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.linkflow.desc">
+                  Многостраничный enterprise-лендинг платформы оркестрации сигналов и рабочих процессов: бесшовный canvas-бумеранг 30 FPS, методология БЭМ, модульный SCSS, чистый JS и производительность 98+ в Google Lighthouse.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">BEM</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">HTML5 Canvas</span>
+                  <span class="wp-card__tag">Web Vitals</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/link/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/link" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- NOVA Pay Fintech Landing -->
+              <div class="wp-card" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Nova-pay/" target="_blank" rel="noopener noreferrer" aria-label="NOVA Pay Fintech Landing Live Demo">
+                  <img class="wp-card__preview-img" src="./images/nova-fintech.webp" alt="NOVA Pay" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.nova.badge">Fintech / UI</span>
+                  <span class="wp-card__feature">Dark Theme UI</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.nova.title">NOVA Pay Fintech Landing</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.nova.desc">
+                  Современный посадочный интерфейс финтех-сервиса с тёмной темой, интерактивной визуализацией платёжных карт и микроанимациями UI-компонентов.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">Vite</span>
+                  <span class="wp-card__tag">Mobile-First</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Nova-pay/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Nova-pay" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- 2rism Travel Discovery Platform -->
+              <div class="wp-card" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Travel-website/" target="_blank" rel="noopener noreferrer" aria-label="2rism Travel Platform Live Demo">
+                  <img class="wp-card__preview-img" src="./images/Travel.webp" alt="2rism Travel Platform" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.travel.badge">Travel / Booking</span>
+                  <span class="wp-card__feature">Autocomplete Search</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.travel.title">2rism Travel Platform</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.travel.desc">
+                  Интерфейс платформы для путешествий и бронирования с автозаполнением поиска направлений (AutoComplete.js), кастомными селектами и адаптивной сеткой отелей и туров.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">AutoComplete.js</span>
+                  <span class="wp-card__tag">CSS3 Flexbox</span>
+                  <span class="wp-card__tag">Custom Select</span>
+                  <span class="wp-card__tag">Mobile-First</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Travel-website/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Travel-website" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Edufree EdTech Landing -->
+              <div class="wp-card" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/tailwind-site/" target="_blank" rel="noopener noreferrer" aria-label="Edufree EdTech Landing Live Demo">
+                  <img class="wp-card__preview-img" src="./images/Edufree.webp" alt="Edufree EdTech Landing" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.edufree.badge">Tailwind CSS</span>
+                  <span class="wp-card__feature">Core Web Vitals</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.edufree.title">Edufree EdTech Landing</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.edufree.desc">
+                  Адаптивный лендинг образовательной платформы на Tailwind CSS с интерактивной фильтрацией курсов и оптимизацией Core Web Vitals.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">Tailwind CSS</span>
+                  <span class="wp-card__tag">HTML5</span>
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">Vite</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/tailwind-site/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/tailwind-site" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Cyberpunk Promo -->
+              <div class="wp-card" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Cyberpunk-only-html-css-js-/" target="_blank" rel="noopener noreferrer" aria-label="Cyberpunk Promo Live Demo">
+                  <img class="wp-card__preview-img" src="./images/Cyberpunk.webp" alt="Cyberpunk Promo" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.cyberpunkFrontend.badge">Promo / Анимации</span>
+                  <span class="wp-card__feature">Parallax Swiper</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.cyberpunkFrontend.title">Cyberpunk Promo</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.cyberpunkFrontend.desc">
+                  Промо-лендинг с неоновым киберпанк-интерфейсом: кастомные параллакс-слайдеры Swiper, интерактивные формы, звуковые эффекты и адаптивная семантическая вёрстка по БЭМ.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">Swiper</span>
+                  <span class="wp-card__tag">Canvas</span>
+                  <span class="wp-card__tag">BEM</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Cyberpunk-only-html-css-js-/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Cyberpunk-only-html-css-js-" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- GameVault Portal -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/GameVault/" target="_blank" rel="noopener noreferrer" aria-label="GameVault Portal Live Demo">
+                  <img class="wp-card__preview-img" src="./images/game-vault.webp" alt="GameVault Portal" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.gamevault.badge">Gaming Community</span>
+                  <span class="wp-card__feature">Dynamic Catalog</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.gamevault.title">GameVault Portal</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.gamevault.desc">
+                  Каталог и комьюнити-хаб для геймеров с динамическим каталогом релизов, карточками игровых серверов и неоновым визуальным стилем.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">CSS Flexbox/Grid</span>
+                  <span class="wp-card__tag">BEM</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/GameVault/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/GameVault" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Crypto-sticky Platform -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/crypto-sticky/" target="_blank" rel="noopener noreferrer" aria-label="Crypto-sticky Platform Live Demo">
+                  <img class="wp-card__preview-img" src="./images/pg.webp" alt="Crypto-sticky" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.cryptosticky.badge">Scroll Experience</span>
+                  <span class="wp-card__feature">Sticky Motion</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.cryptosticky.title">Crypto-sticky Platform</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.cryptosticky.desc">
+                  Интерфейс крипто-платформы с фиксацией секций при скролле (sticky scroll experience), интерактивными таблицами курсов и анимацией переходов.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">CSS Sticky</span>
+                  <span class="wp-card__tag">JavaScript</span>
+                  <span class="wp-card__tag">CSS3 Animations</span>
+                  <span class="wp-card__tag">BEM</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/crypto-sticky/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/crypto-sticky" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Legal Services -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Legal-website/" target="_blank" rel="noopener noreferrer" aria-label="Legal Services Live Demo">
+                  <img class="wp-card__preview-img" src="./images/legal.webp" alt="Legal Services" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.legalFrontend.badge">Корпоративный сайт</span>
+                  <span class="wp-card__feature">Swiper &amp; FAQ</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.legalFrontend.title">Legal Services</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.legalFrontend.desc">
+                  Корпоративный сайт юридической компании: адаптивная семантическая вёрстка по БЭМ, слайдер отзывов Swiper, аккордеон FAQ и модальные формы заявок.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">Swiper</span>
+                  <span class="wp-card__tag">HTML5</span>
+                  <span class="wp-card__tag">BEM</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Legal-website/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Legal-website" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- 505: Survive Game Landing -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/505/?lang=ENG" target="_blank" rel="noopener noreferrer" aria-label="Survive at all costs (505) Live Demo">
+                  <img class="wp-card__preview-img" src="./images/5051.webp" alt="Survive at all costs (505)" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.survive505.badge">Gaming / Promo</span>
+                  <span class="wp-card__feature">Multilingual UI</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.survive505.title">Survive at all costs (505)</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.survive505.desc">
+                  Промо-лендинг для ПК-игры в жанре survival с переключением языков (ENG/RU), интерактивным блоком системных требований, аккордеонами и адаптивной семантической вёрсткой.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">Multilingual</span>
+                  <span class="wp-card__tag">BEM</span>
+                  <span class="wp-card__tag">Responsive</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/505/?lang=ENG" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/505" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Sneakmax Sneaker Store -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Sneakmax/" target="_blank" rel="noopener noreferrer" aria-label="Sneakmax Sneaker Store Live Demo">
+                  <img class="wp-card__preview-img" src="./images/sneakmax.webp" alt="Sneakmax Sneaker Store" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.sneakmaxFrontend.badge">E-Commerce / Quiz</span>
+                  <span class="wp-card__feature">noUiSlider Filter</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.sneakmaxFrontend.title">Sneakmax Sneaker Store</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.sneakmaxFrontend.desc">
+                  Фронтенд интернет-магазина обуви: интерактивный квиз подбора кроссовок, динамическая фильтрация цены на noUiSlider, модальное быстрое превью и корзина.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">SCSS</span>
+                  <span class="wp-card__tag">Swiper</span>
+                  <span class="wp-card__tag">noUiSlider</span>
+                  <span class="wp-card__tag">BEM</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Sneakmax/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Sneakmax" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- House of Gambling -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Animation-web/" target="_blank" rel="noopener noreferrer" aria-label="House of Gambling Live Demo">
+                  <img class="wp-card__preview-img" src="./images/animation.webp" alt="House of Gambling" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge wp-card__badge--igaming" data-i18n="projects.cards.animation.badge">iGaming / Анимации</span>
+                  <span class="wp-card__feature">CSS Animations</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.animation.title">House of Gambling</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.animation.desc">
+                  Промо-лендинг для iGaming и партнёрских программ с плавной CSS-анимацией слота, интерактивным калькулятором дохода и мультиязычностью.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">HTML5</span>
+                  <span class="wp-card__tag">CSS3 Animations</span>
+                  <span class="wp-card__tag">JavaScript (ES6+)</span>
+                  <span class="wp-card__tag">Mobile-First</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Animation-web/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Animation-web" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+              <!-- Cybersecurity Operations Center -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/Security-Operations/" target="_blank" rel="noopener noreferrer" aria-label="Cybersecurity Operations Center Live Demo">
+                  <img class="wp-card__preview-img" src="./images/Security-Operations.webp" alt="Cybersecurity Operations Center" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.security.badge">React &amp; TypeScript</span>
+                  <span class="wp-card__feature">Recharts Analytics</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.security.title">Cybersecurity Operations Center</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.security.desc">
+                  Панель мониторинга сетевой безопасности и сетевого трафика на React и TypeScript с интерактивными графиками Recharts, фильтрацией инцидентов и аналитикой в реальном времени.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">React</span>
+                  <span class="wp-card__tag">TypeScript</span>
+                  <span class="wp-card__tag">Recharts</span>
+                  <span class="wp-card__tag">REST API</span>
+                  <span class="wp-card__tag">Vite</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/Security-Operations/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/Security-Operations" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+
+              <!-- Techwear Store -->
+              <div class="wp-card is-hidden wp-card--extra" data-category="frontend">
+                <a class="wp-card__preview" href="https://lelyaler.github.io/techwear-store/" target="_blank" rel="noopener noreferrer" aria-label="Techwear Store Live Demo">
+                  <img class="wp-card__preview-img" src="./images/techwear.webp" alt="Techwear Store" width="480" height="270" loading="lazy" decoding="async" />
+                  <div class="wp-card__preview-overlay">
+                    <span class="wp-card__preview-badge">Live Demo ↗</span>
+                  </div>
+                </a>
+                <div class="wp-card__header">
+                  <span class="wp-card__badge" data-i18n="projects.cards.techwear.badge">E-Commerce UI</span>
+                  <span class="wp-card__feature">Lookbook Slider</span>
+                </div>
+                <h4 class="wp-card__title" data-i18n="projects.cards.techwear.title">Techwear Store</h4>
+                <p class="wp-card__desc" data-i18n="projects.cards.techwear.desc">
+                  Концепт интернет-магазина технологичной одежды с асимметричной типографикой, фильтрами категорий и интерактивной галереей лукбука.
+                </p>
+                <div class="wp-card__tags">
+                  <span class="wp-card__tag">React</span>
+                  <span class="wp-card__tag">TypeScript</span>
+                  <span class="wp-card__tag">Vite</span>
+                  <span class="wp-card__tag">Web Audio API</span>
+                </div>
+                <div class="wp-card__actions">
+                  <a class="link button button-yellow" href="https://lelyaler.github.io/techwear-store/" target="_blank" rel="noopener noreferrer" data-i18n="projects.visitBtn">Live Demo</a>
+                  <a class="link button" href="https://github.com/Lelyaler/techwear-store" target="_blank" rel="noopener noreferrer" data-i18n="projects.githubBtn">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="projects__more-container">
+              <button
+                class="projects__expand-btn"
+                id="projects-expand-btn"
+                type="button"
+                aria-expanded="false"
+              >
+                <span class="projects__expand-btn-text">Показать остальные проекты (ещё 8)</span>
+                <svg
+                  class="projects__expand-btn-icon"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <dialog class="demo-modal" id="demo-modal" aria-labelledby="demo-modal-title">
+            <div class="demo-modal__box">
+              <div class="demo-modal__header">
+                <h3 class="demo-modal__title" id="demo-modal-title">Demo</h3>
+                <button
+                  class="demo-modal__close"
+                  id="demo-modal-close"
+                  type="button"
+                  aria-label="Закрыть демо"
+                  data-i18n-attr="aria-label:projects.demoCloseAria"
+                >
+                  ✕
+                </button>
+              </div>
+              <div class="demo-modal__media" id="demo-modal-media"></div>
+            </div>
+          </dialog>
         </section>
       </main>
     </div>
@@ -1214,38 +1151,40 @@
               playsinline
               preload="none"
             >
-              <source data-src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260314_131748_f2ca2a28-fed7-44c8-b9a9-bd9acdd5ec31.mp4" type="video/mp4">
+              <source data-src="./videos/contacts-bg.mp4" type="video/mp4">
             </video>
             <div class="contacts__video-overlay"></div>
           </div>
           <div class="contacts__inner">
             <h2 class="title" data-splitting="chars" data-i18n="contacts.title">Контакты</h2>
             <p class="contacts__subtitle" data-i18n="contacts.subtitle">
-              Открыта к интересным предложениям о сотрудничестве, фронтенд-проектам и коммерческой разработке.
+              Открыта к предложениям на позицию Full-Stack Developer, сложной коммерческой разработке на PHP/WooCommerce и продуктовым проектам.
             </p>
             <ul class="contacts__list">
               <li class="about__list-item">
                 <div class="about__contacts-img">
-                  <img
-                    src="./images/smile.svg"
-                    class="about__contacts-icon"
-                    alt=""
-                    aria-hidden="true"
-                    width="24"
-                    height="24"
-                    loading="lazy"
-                  />
+                  <a href="https://github.com/Lelyaler" target="_blank" rel="noopener noreferrer" aria-label="Профиль на GitHub" data-i18n-attr="aria-label:contacts.githubAria">
+                    <img
+                      src="./images/github.svg"
+                      class="about__contacts-icon"
+                      alt=""
+                      aria-hidden="true"
+                      width="24"
+                      height="24"
+                      loading="lazy"
+                    />
+                  </a>
                 </div>
                 <div class="about__contacts-info">
-                  <h3 class="about__contacts-title" data-i18n="contacts.nameLabel">Имя</h3>
+                  <h3 class="about__contacts-title" data-i18n="contacts.githubLabel">GitHub</h3>
                   <div class="about__contacts-val-row">
-                    <span class="about__contacts-description" data-i18n="contacts.nameValue">Валерия Чернявская</span>
+                    <a href="https://github.com/Lelyaler" target="_blank" rel="noopener noreferrer" class="about__contacts-description">github.com/Lelyaler</a>
                     <button
                       class="about__copy-btn"
                       type="button"
-                      data-copy="Валерия Чернявская"
-                      aria-label="Скопировать имя"
-                      data-i18n-attr="data-copy:contacts.nameValue,aria-label:contacts.copyNameAria"
+                      data-copy="https://github.com/Lelyaler"
+                      aria-label="Скопировать ссылку на GitHub"
+                      data-i18n-attr="aria-label:contacts.copyGithubAria"
                     >
                       <svg class="about__copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
@@ -1349,7 +1288,25 @@
                 </div>
                 <div class="about__contacts-info">
                   <h3 class="about__contacts-title" data-i18n="contacts.phoneLabel">Телефон</h3>
-                  <a href="tel:+375292209426" class="about__contacts-description">+375(29) 220 94 26</a>
+                  <div class="about__contacts-val-row">
+                    <a href="tel:+375292209426" class="about__contacts-description">+375(29) 220 94 26</a>
+                    <button
+                      class="about__copy-btn"
+                      type="button"
+                      data-copy="+375292209426"
+                      aria-label="Скопировать телефон"
+                      data-i18n-attr="aria-label:contacts.copyPhoneAria"
+                    >
+                      <svg class="about__copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                      </svg>
+                      <svg class="about__check-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#fdca40" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                      </svg>
+                      <span class="about__copy-tooltip" data-i18n="contacts.copied">Скопировано!</span>
+                    </button>
+                  </div>
                 </div>
               </li>
               <li class="about__list-item">
@@ -1394,21 +1351,32 @@
                 </div>
                 <div class="about__contacts-info">
                   <h3 class="about__contacts-title about__contacts-resume-title" data-i18n="contacts.resumeTitle">Резюме</h3>
-                  <a
-                    class="about__contacts-description about__contacts-resume-desc"
-                    href="https://lelyaler.github.io/anketa/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-i18n="contacts.resumeDesc"
-                    data-i18n-attr="href:contacts.resumeLink"
-                    >Открыть резюме</a
-                  >
+                  <div class="about__contacts-val-row">
+                    <a
+                      class="about__contacts-description about__contacts-resume-desc"
+                      href="https://lelyaler.github.io/anketa/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-i18n="contacts.resumeDesc"
+                      data-i18n-attr="href:contacts.resumeLink"
+                      >Открыть резюме</a
+                    >
+                    <a
+                      class="about__pdf-btn"
+                      href="./cv/резюме.pdf"
+                      download="Valeriya_Cherniavskaya_CV_RU.pdf"
+                      aria-label="Скачать резюме в PDF"
+                      title="Скачать PDF"
+                      data-i18n-attr="href:contacts.resumePdfLink,download:contacts.resumePdfName,aria-label:contacts.resumePdfAria,title:contacts.resumePdfTitle"
+                      >PDF</a
+                    >
+                  </div>
                 </div>
               </li>
             </ul>
           </div>
           <footer class="footer contacts__footer">
-            <p class="footer__copy" data-i18n="footer.copy">© 2026 Валерия Чернявская. WordPress &amp; Frontend Developer Portfolio.</p>
+            <p class="footer__copy" data-i18n="footer.copy">© 2026 Валерия Чернявская. Full-Stack WordPress Developer Portfolio.</p>
           </footer>
         </section>
     <button
@@ -1431,76 +1399,25 @@
         <polyline points="18 15 12 9 6 15"></polyline>
       </svg>
     </button>
-    <script defer src="translations.js?v=53"></script>
-    <script defer src="main.js?v=59"></script>
+    <script defer src="translations.js?v=64"></script>
+    <script defer src="main.js?v=65"></script>
     <script>
 "use strict";
 (() => {
   function initLivingPortrait() {
     if (typeof window === "undefined") return;
     if (window.__faceEngineActive) return;
-    const P = "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_";
     const isMobile = window.innerWidth < 760;
-    const SHEETW = isMobile ? 480 : 1024;
-    const QUALITY = isMobile ? 85 : 90;
-    const url = (id) => id === "local_wind" ? "./images/wind.webp" : P + id + ".png&w=" + SHEETW + "&q=" + QUALITY;
-    const IDS = {
-      "left": "20261031_041539_0c28e75d-625c-458f-8856-6b453a928025",
-      "closed": "20261031_041538_8fc82176-77a6-4184-8f32-945745b2f221",
-      "shock": "20261031_041539_ee462c23-6248-4ef8-83d4-807441048b67",
-      "tongue": "20261031_041539_75259b31-bca1-4dcd-adb9-31a25fa07a11",
-      "right": "20261031_041648_92b934ff-4d25-4e28-972f-cef1e88f054f",
-      "downleft": "20261031_041648_94ec5df2-86e4-481d-a104-6604cd3ee36b",
-      "upright": "20261031_041648_8de72dda-4c29-4d52-a259-acb682b21567",
-      "up": "20261031_041648_736f4839-4571-4677-898f-c5f64bfeb525",
-      "downright": "20261031_041649_eed87373-0d0c-4401-ab76-ad8da40421d3",
-      "down": "20261031_041649_143660e6-f71a-4874-b97f-fb8890d5b1a1",
-      "half": "20261031_041704_053e92a5-721a-4f93-86d8-631c1b8ea31a",
-      "cross": "20261031_041705_dc163465-5cfa-40c1-8c43-76c5deb789a0",
-      "angry": "20261031_041706_bc89f0b6-438d-46fc-86bd-d3ae08b1a561",
-      "scrunch": "20261031_041706_87b48b08-cc37-4278-96c2-8ac49d48a165",
-      "winkr": "20261031_041705_f622e78c-2c3d-4635-b4ac-bab0e5b2862a",
-      "winkl": "20261031_041705_df901488-4988-4b29-9517-44d417ead6f2",
-      "raised": "20261031_041705_53d6bed3-91ae-47f4-a306-6615fc30c3a7",
-      "puff": "20261031_041721_69a2bd4b-a663-4638-9fe1-952d640726e5",
-      "laugh": "20261031_041722_402f7a03-a57c-418c-a513-65d5ee89aecf",
-      "yawn": "20261031_041726_3ccd0f66-112a-408b-870d-84a73b907211",
-      "grin": "20261031_041722_14bedc29-1d7e-407f-800c-f8a584be9743",
-      "kiss": "20261031_041722_c9dfa379-7ad7-469a-a7a1-2207ea3b2132",
-      "cry": "20261031_041725_ab6d29ed-9c51-4d18-9a19-15161a42b914",
-      "smug": "20261031_041726_941343db-f191-42e2-a20d-76471622963b",
-      "scared": "20261031_041742_76d19aad-5f53-4657-bda1-ed0ba07d0919",
-      "fish": "20261031_041738_1b8b311f-0b40-4014-9301-f855cadf7775",
-      "dizzy": "20261031_041739_d2d94cc6-c8a8-4948-b160-433b4ee8d335",
-      "wind": "local_wind",
-      "sse": "20261031_041847_06cd56a3-85a3-428f-9761-40f0455fea28",
-      "nnw": "20261031_041848_c954304f-6a0f-40e7-90a7-61e760ec3217",
-      "ese": "20261031_041848_cf01800b-186c-4534-b3fa-839000a9ab40",
-      "ene": "20261031_041848_5baf5c75-5af4-43cc-9e36-6d5bb7268cc9",
-      "wnw": "20261031_041848_9b609e34-57f0-47f0-a733-270f3d487766",
-      "ssw": "20261031_041848_08ae5fa2-0ba2-43b3-948c-dcde293d6957",
-      "wsw": "20261031_041849_84482741-9730-4a28-be2f-e85c04206a2d",
-      "ouch": "20261031_041903_1df48a13-6d25-42e4-9666-f762bc338f2a",
-      "deadpan": "20261031_041904_18bc71c8-d88a-4c12-9e43-82b8ac222b00",
-      "yawn1": "20261031_041904_3b68d48d-633a-4761-9af7-e574da308039",
-      "yawn2": "20261031_041904_7027967a-59be-4eec-b6e1-6ec2255df748",
-      "whistle1": "20261031_041905_03626778-4a7a-4bd8-9136-658e44c36fe3",
-      "nne": "20261031_041903_73a000c6-37b6-48a1-a60a-628954160c41",
-      "yawn4": "20261031_041905_66ce2f38-8e7d-4ade-b678-9020af378b08",
-      "sneeze1": "20261031_041920_d4fee90e-7fb7-43ff-b378-bc549653f68d",
-      "gum1": "20261031_041921_3c249ba4-f88e-49f5-b985-c7380ec5c91a",
-      "gum2": "20261031_041922_8d65cee5-5d05-4c89-a3c9-8a397c060e04",
-      "whistle2": "20261031_041920_ba051a0a-45bb-4004-b0e6-73d2cd519d71",
-      "sneeze2": "20261031_041920_f30e74cb-21f3-4f11-8b9d-e4a1f469307e",
-      "gum3": "20261031_041923_a427c4d9-f78a-41e5-acd6-91adc3c79025",
-      "gumpop": "20261031_041926_358ed853-58d5-45c0-bcb6-f052169c6f2d",
-      "hearts": "20261031_041938_b3929b4d-e3d9-4e5d-8cd0-7ec8ef5248ba",
-      "stars": "20261031_041940_4128a9d8-9ce2-4b51-a8b7-84cdcb0b4f12",
-      "snore": "20261031_041936_e5a6759e-7dd8-4425-a913-98ac6633603f",
-      "shy": "20261031_041937_7f0eff0c-37ce-4d0c-9f5d-547d75e45e93",
-      "sick": "20261031_041941_59aa6c28-2fc5-40d7-bb9a-699fd8539d59",
-      "rest": "20261031_040619_2f6f349e-a4a7-40db-8e9b-03b6acd8b99a"
-    };
+    const url = (name) => name === "wind" ? "./images/wind.webp" : "./images/face/" + name + ".webp";
+    const NAMES = [
+      "left", "closed", "shock", "tongue", "right", "downleft", "upright", "up",
+      "downright", "down", "half", "cross", "angry", "scrunch", "winkr", "winkl",
+      "raised", "puff", "laugh", "yawn", "grin", "kiss", "cry", "smug", "scared",
+      "fish", "dizzy", "wind", "sse", "nnw", "ese", "ene", "wnw", "ssw", "wsw",
+      "ouch", "deadpan", "yawn1", "yawn2", "whistle1", "nne", "yawn4", "sneeze1",
+      "gum1", "gum2", "whistle2", "sneeze2", "gum3", "gumpop", "hearts", "stars",
+      "snore", "shy", "sick", "rest"
+    ];
     const RING = ["e", "ene", "ne", "nne", "n", "nnw", "nw", "wnw", "w", "wsw", "sw", "ssw", "s", "sse", "se", "ese"];
     const EYEFILE = { e: "right", ene: "ene", ne: "upright", nne: "nne", n: "up", nnw: "nnw", nw: "wnw", wnw: "wnw", w: "left", wsw: "wsw", sw: "downleft", ssw: "ssw", s: "down", sse: "sse", se: "downright", ese: "ese", half: "half", closed: "closed" };
     const OVER = 1.7, N = isMobile ? 32 : 36, M = N + 1, SPAN = OVER / N, ORIGIN = 0.5 - OVER / 2;
@@ -1657,10 +1574,9 @@
     gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
     const load = (name) => new Promise((res) => {
       const i = new Image();
-      i.crossOrigin = "anonymous";
       i.onload = () => res(i);
       i.onerror = () => res(null);
-      i.src = url(IDS[name]);
+      i.src = url(name);
     });
     function upload(name, img) {
       const t = gl.createTexture();
@@ -2125,7 +2041,14 @@
         if (img) upload(n, img);
       };
       await Promise.all([take("closed"), take("half")]);
-      const remaining = Object.keys(IDS).filter((n) => !["rest", "closed", "half"].includes(n));
+      const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+      const saveData = Boolean(conn && (conn.saveData || /2g/i.test(conn.effectiveType || "")));
+      const MOBILE_ESSENTIALS = ["up", "down", "left", "right", "grin", "winkl", "shock"];
+      const remaining = saveData
+        ? []
+        : isMobile
+          ? MOBILE_ESSENTIALS.filter((n) => NAMES.includes(n))
+          : NAMES.filter((n) => !["rest", "closed", "half"].includes(n));
       const loadIdle = () => {
         let i = 0;
         const nextBatch = () => {

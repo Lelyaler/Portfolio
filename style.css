@@ -1664,6 +1664,10 @@ section[id] {
   border-color: #fdca40;
 }
 
+.wp-card:has([data-demo-modal]) {
+  cursor: pointer;
+}
+
 .wp-card__header {
   display: flex;
   justify-content: space-between;

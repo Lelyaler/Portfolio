@@ -455,9 +455,10 @@ if (!prefersReducedMotion && !isMobileDevice) {
   document.querySelectorAll(".wp-card__preview[data-demo-video]").forEach((preview) => {
     const src = preview.dataset.demoVideo;
     if (!src) return;
+    const card = preview.closest(".wp-card") || preview;
     let videoEl = null;
 
-    preview.addEventListener("pointerenter", () => {
+    card.addEventListener("pointerenter", () => {
       if (!videoEl) {
         videoEl = document.createElement("video");
         videoEl.className = "wp-card__preview-video";
@@ -473,7 +474,7 @@ if (!prefersReducedMotion && !isMobileDevice) {
       videoEl.play().catch(() => {});
     });
 
-    preview.addEventListener("pointerleave", () => {
+    card.addEventListener("pointerleave", () => {
       if (!videoEl) return;
       videoEl.pause();
       videoEl.classList.remove("is-playing");
@@ -520,7 +521,12 @@ function openDemoModal(src, title) {
 
 if (demoModal) {
   document.addEventListener("click", (e) => {
-    const trigger = e.target.closest("[data-demo-modal]");
+    if (e.target.closest(".wp-card__actions a")) return;
+    let trigger = e.target.closest("[data-demo-modal]");
+    if (!trigger) {
+      const card = e.target.closest(".wp-card");
+      trigger = card ? card.querySelector("[data-demo-modal]") : null;
+    }
     if (!trigger) return;
     e.preventDefault();
     const cardTitle = trigger.closest(".wp-card")?.querySelector(".wp-card__title")?.textContent?.trim();

@@ -33,8 +33,8 @@ const translations = {
       metaFormat: "Удалённо / Гибрид (Минск) · Full-time / Проектно",
       metaTz: "Часовой пояс: UTC+3 (пересечение с ЕС)",
       metaLang: "Языки: RU / BY (родной) · EN (B1)",
-      p1: "<strong>Full-Stack WordPress Developer</strong> с <strong>4 годами коммерческого опыта</strong> (продуктовая команда и клиентские проекты с 2022 года). Пишу кастомные темы, плагины и интеграции на <strong>PHP (ООП, PSR-4, REST API)</strong> без конструкторов, магазины на <strong>WooCommerce (HPOS)</strong> и блоки <strong>Gutenberg (Block API, ACF Pro)</strong> — с упором на безопасность и <strong>Core Web Vitals</strong>.",
-      p2: "Работала в продуктовой компании <strong>MaxBitSolution (резидент ПВТ Беларуси, iGaming-направление)</strong> в связке с SEO-командой: закрывала критические баги индексации и ранжирования за <strong>2–4 часа</strong>, разрабатывала кастомные плагины и блоки Gutenberg на ACF Pro, настраивала мультиязычность (<code>canonical</code> / <code>hreflang</code>) и оптимизировала <strong>Core Web Vitals</strong> под 90%+ мобильного трафика.",
+      p1: "<strong>Full-Stack WordPress Developer</strong> с <strong>4 годами коммерческого опыта</strong> (продуктовая команда и клиентские проекты с 2022 года). Пишу кастомные темы, плагины и интеграции на <strong>PHP (ООП, PSR-4, REST API)</strong> без конструкторов, магазины на <strong>WooCommerce (HPOS)</strong> и блоки <strong>Gutenberg (Block API, ACF Pro)</strong> с упором на безопасность и <strong>Core Web Vitals</strong>.",
+      p2: "Работала в продуктовой компании <strong>MaxBitSolution (резидент ПВТ Беларуси, iGaming-направление)</strong> в связке с SEO-командой: закрывала критические баги индексации и ранжирования за <strong>2–4 часа</strong>, разрабатывала кастомные плагины и блоки Gutenberg на ACF Pro, настраивала мультиязычность (<code>canonical</code> / <code>hreflang</code>), кэширование и оптимизацию под 90%+ мобильного трафика.",
       p3: "Параллельно веду клиентские проекты под ключ (под NDA): проектирую архитектуру, закрываю полный цикл сборки и деплоя (<strong>Vite/Webpack</strong>, <strong>Docker</strong>, <strong>VPS Linux/SSH, SSL, DNS</strong>). Веду <strong>AI-driven разработку</strong> (Claude Code, AI-агенты) для прототипирования, бойлерплейта и тестов, при этом архитектуру проектирую сама и провожу строгое ручное ревью безопасности каждого коммита.",
       comp1Title: "Кастомный WordPress & PHP",
       comp1Desc: "Темы и плагины с нуля (ООП, PSR-4, хуки/фильтры), кастомные REST API эндпоинты, интеграция внешних API и платёжек, безопасность WP (nonce, $wpdb->prepare, санитизация).",
@@ -60,9 +60,9 @@ const translations = {
         m1Label: "LCP (Mobile)",
         m2Label: "CLS сдвиг",
         m3Label: "PageSpeed Mobile",
-        problem: "На мобильном трафике (92% аудитории) посадочные теряли позиции из-за долгой отрисовки первого экрана (LCP 3.8 с), тяжёлых скриптов и сдвигов вёрстки от динамических блоков.",
+        problem: "На мобильном трафике (90%+ аудитории) посадочные теряли позиции из-за долгой отрисовки первого экрана (LCP 3.6 с), тяжёлых скриптов и сдвигов вёрстки от динамических блоков.",
         solution: "Выделила Critical CSS, убрала блокирующие JS-зависимости, перевела графику в WebP/AVIF с fetchpriority и фиксированными пропорциями, настроила страничный кэш и правила Edge Cache в Cloudflare.",
-        result: "LCP снизился на <strong>53%</strong>, повторные визиты ускорились в <strong>2 раза</strong>; все ключевые шаблоны вышли в «зелёную зону» Core Web Vitals в Google Search Console."
+        result: "Первичная загрузка на ключевых шаблонах ускорилась на <strong>39%</strong> (LCP 3.6 → 2.2 с), повторные визиты за счёт кэширования ускорились на <strong>50%</strong>; страницы вышли в «зелёную зону» Core Web Vitals."
       },
       c2: {
         badge: "Technical SEO · Multi-GEO",
@@ -77,14 +77,14 @@ const translations = {
       },
       c3: {
         badge: "E-Commerce · Под ключ",
-        company: "Клиентский проект · ~1 800 SKU",
+        company: "Клиентский проект · NDA",
         title: "Миграция магазина с Elementor на WooCommerce (HPOS) и Gutenberg",
         m1Label: "LCP каталога",
         m2Label: "Сборка промо-лендинга",
-        m3Label: "Размер DOM",
+        m3Label: "Активных плагинов",
         problem: "Магазин на Elementor и 25+ плагинах тормозил на мобильной фильтрации (TTFB > 1.1 с, LCP 4.3 с), а запуск каждой акционной страницы требовал 1–2 дней работы разработчика.",
-        solution: "Разработала тему с нуля на PHP и WooCommerce (HPOS) с AJAX-фильтрами на REST API и кэшем в Transients, собрала 14 кастомных блоков Gutenberg + ACF Pro и перенесла проект на VPS без простоя.",
-        result: "Каталог ускорился в <strong>2.5 раза</strong> (LCP <strong>1.7 с</strong>), контент-менеджеры сами собирают лендинги за <strong>25 минут</strong> без правок кода, отказы на мобильном чекауте снизились на <strong>18%</strong>."
+        solution: "Разработала тему с нуля на PHP и WooCommerce (HPOS) с AJAX-фильтрами на REST API и кэшем в Transients, собрала кастомные блоки Gutenberg + ACF Pro и перенесла проект на VPS без простоя.",
+        result: "Каталог ускорился <strong>более чем в 2 раза</strong> (LCP до ~<strong>1.9 с</strong>), контент-менеджеры сами собирают лендинги за <strong>30 минут</strong> без правок кода, а база плагинов сократилась с 25+ до 5."
       }
     },
     skills: {
@@ -95,7 +95,7 @@ const translations = {
     },
     projects: {
       title: "Open-Source проекты",
-      lead: "Личные инженерные проекты с открытым кодом и живыми демо в браузере — коммерческий код закрыт NDA, поэтому архитектуру PHP/WP показываю на собственных модулях.",
+      lead: "Личные инженерные проекты с открытым кодом и живыми демо в браузере: коммерческий код закрыт NDA, поэтому архитектуру PHP/WP показываю на собственных модулях.",
       petBadge: "Личные проекты · Open Source",
       groupWpTitle: "WordPress & Инженерные решения",
       groupWpDesc: "Кастомные темы и плагины на PHP без конструкторов, нативный Gutenberg (Block API), WooCommerce и инструменты технического SEO/GEO.",
@@ -139,7 +139,7 @@ const translations = {
         },
         seoSentinel: {
           badge: "GEO / Technical SEO",
-          title: "SEO Sentinel — Technical SEO & GEO Toolkit",
+          title: "SEO Sentinel - Technical SEO & GEO Toolkit",
           desc: "Инструмент глубокого технического SEO-аудита, анализа поисковой выдачи и оптимизации под нейросетевой поиск (GEO). Оценка структуры контента, автогенерация Schema.org JSON-LD, проверка HTTP-заголовков и PHPUnit-тесты.",
           tech: "PHP 8.2, PSR-4, PHPUnit, GEO, Schema.org, Docker"
         },
@@ -317,7 +317,7 @@ const translations = {
       metaTz: "Timezone: UTC+3 (EU & UK overlap)",
       metaLang: "Languages: English (B1) · RU / BY (Native)",
       p1: "<strong>Full-Stack WordPress Developer</strong> with <strong>4 years of commercial experience</strong> (product engineering &amp; client projects since 2022). I build custom <strong>PHP (OOP, PSR-4, REST API)</strong> themes and plugins without page builders, <strong>WooCommerce (HPOS)</strong> stores, and <strong>Gutenberg (Block API, ACF Pro)</strong> blocks focused on security and <strong>Core Web Vitals</strong>.",
-      p2: "At <strong>MaxBitSolution (Belarus HTP resident, iGaming product)</strong>, I partnered closely with the SEO team — resolving critical indexing and ranking bugs within <strong>2–4 hours</strong>, engineering custom plugins and ACF Pro Gutenberg blocks, configuring multilingual <code>canonical</code> / <code>hreflang</code> architecture, and optimizing <strong>Core Web Vitals</strong> for 90%+ mobile traffic.",
+      p2: "At <strong>MaxBitSolution (Belarus HTP resident, iGaming product)</strong>, I partnered closely with the SEO team: resolving critical indexing and ranking bugs within <strong>2–4 hours</strong>, engineering custom plugins and ACF Pro Gutenberg blocks, configuring multilingual <code>canonical</code> / <code>hreflang</code> architecture, and tuning caching for 90%+ mobile traffic.",
       p3: "Alongside product work, I deliver end-to-end client projects (under NDA): architecting systems and handling the full build &amp; deployment cycle (<strong>Vite/Webpack</strong>, <strong>Docker</strong>, <strong>VPS Linux/SSH, SSL, DNS</strong>). I practice <strong>AI-driven development</strong> (Claude Code, AI agents) for rapid prototyping, boilerplate, and test scaffolding, while owning system architecture and performing strict manual security &amp; code review on every commit.",
       comp1Title: "Custom WordPress & PHP",
       comp1Desc: "Themes & plugins from scratch (OOP, PSR-4, hooks/filters), custom REST API endpoints, external API & payment integrations, and WP security (nonces, $wpdb->prepare, sanitization).",
@@ -343,9 +343,9 @@ const translations = {
         m1Label: "Mobile LCP",
         m2Label: "CLS Score",
         m3Label: "PageSpeed Mobile",
-        problem: "Across mobile traffic (92% share), key landing pages lost search visibility due to slow initial paint (3.8s LCP), render-blocking scripts, and layout shifts caused by dynamic widgets.",
+        problem: "Across mobile traffic (90%+ share), key landing pages lost search visibility due to slow initial paint (3.6s LCP), render-blocking scripts, and layout shifts caused by dynamic widgets.",
         solution: "Extracted Critical CSS, deferred non-essential JS, migrated media to WebP/AVIF with fetchpriority and explicit aspect ratios, and tuned full-page caching plus Cloudflare Edge rules.",
-        result: "Cut mobile LCP by <strong>53%</strong> and repeat-visit load time in half, moving all priority templates into Google Search Console's green Core Web Vitals zone."
+        result: "Accelerated initial load on priority templates by <strong>39%</strong> (LCP 3.6s → 2.2s) and repeat visits by <strong>50%</strong> via caching, moving pages into Google Search Console's green Core Web Vitals zone."
       },
       c2: {
         badge: "Technical SEO · Multi-GEO",
@@ -360,14 +360,14 @@ const translations = {
       },
       c3: {
         badge: "E-Commerce · End-to-End",
-        company: "Client Store · ~1,800 SKUs",
+        company: "Client Store · NDA",
         title: "Migrating an Elementor Store to Custom WooCommerce (HPOS) & Gutenberg",
         m1Label: "Catalog LCP",
         m2Label: "Promo Page Launch",
-        m3Label: "DOM Nodes",
+        m3Label: "Active Plugins",
         problem: "A WooCommerce store built on Elementor and 25+ plugins lagged during mobile catalog filtering (TTFB > 1.1s, LCP 4.3s), and launching any promo page required 1–2 days of developer time.",
-        solution: "Built a clean PHP & WooCommerce (HPOS) theme from scratch with REST API AJAX filters and Transient caching, created 14 custom ACF Pro Gutenberg blocks, and ran a zero-downtime VPS migration.",
-        result: "Accelerated catalog rendering <strong>2.5x</strong> (LCP <strong>1.7s</strong>), enabled editors to assemble promo pages in <strong>25 minutes</strong> without dev tickets, and reduced mobile checkout bounce by <strong>18%</strong>."
+        solution: "Built a clean PHP & WooCommerce (HPOS) theme from scratch with REST API AJAX filters and Transient caching, created custom ACF Pro Gutenberg blocks, and ran a zero-downtime VPS migration.",
+        result: "Accelerated catalog rendering <strong>more than 2x</strong> (LCP ~<strong>1.9s</strong>), enabled editors to assemble promo pages in <strong>30 minutes</strong> without dev tickets, and trimmed plugins from 25+ down to 5."
       }
     },
     skills: {
@@ -378,7 +378,7 @@ const translations = {
     },
     projects: {
       title: "Open-Source Projects",
-      lead: "Personal open-source engineering demos with live browser sandboxes — commercial production code is under NDA, so I showcase my PHP/WP architecture through standalone modules.",
+      lead: "Personal open-source engineering demos with live browser sandboxes: commercial production code is under NDA, so I showcase my PHP/WP architecture through standalone modules.",
       petBadge: "Personal Projects · Open Source",
       groupWpTitle: "WordPress & Engineering",
       groupWpDesc: "Custom PHP themes & plugins without page builders, native Gutenberg (Block API), WooCommerce, and technical SEO/GEO tooling.",
@@ -422,7 +422,7 @@ const translations = {
         },
         seoSentinel: {
           badge: "GEO / Technical SEO",
-          title: "SEO Sentinel — Technical SEO & GEO Toolkit",
+          title: "SEO Sentinel - Technical SEO & GEO Toolkit",
           desc: "Technical SEO audit, SERP structure analyzer, and Generative Engine Optimization (GEO) toolkit in PHP 8.2 (OOP, PSR-4). Features automated Schema.org JSON-LD generation, HTTP header diagnostics, and PHPUnit tests.",
           tech: "PHP 8.2, PSR-4, PHPUnit, GEO, Schema.org, Docker"
         },

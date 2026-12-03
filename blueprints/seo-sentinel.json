@@ -1,0 +1,22 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "landingPage": "/seo-sentinel/public/index.php",
+  "steps": [
+    {
+      "step": "writeFiles",
+      "writeToPath": "/wordpress/seo-sentinel",
+      "filesTree": {
+        "resource": "git:directory",
+        "url": "https://github.com/Lelyaler/seo-sentinel",
+        "ref": "main"
+      }
+    }
+  ]
+}

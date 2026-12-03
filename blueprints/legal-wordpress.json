@@ -1,0 +1,27 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "landingPage": "/",
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/Lelyaler/legal-wordpress",
+        "ref": "main"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "legal-wordpress"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\n$page_id = wp_insert_post([\n    'post_type' => 'page',\n    'post_title' => 'Legal Corporate',\n    'post_content' => '',\n    'post_status' => 'publish',\n]);\nif ($page_id && !is_wp_error($page_id)) {\n    update_option('show_on_front', 'page');\n    update_option('page_on_front', $page_id);\n}\n"
+    }
+  ]
+}

@@ -241,6 +241,9 @@ onReveal(".about", 100, () => {
     gsap.to(".about .about__description .word", { stagger: 0.015, opacity: 1, ease: "power2.inOut" });
   }
 });
+onReveal(".cases", 140, () => {
+  revealTitle(".cases h2 .char");
+});
 onReveal(".skills", 150, () => {
   revealTitle(".skills h2 .char");
   slideUp(".skills__list");

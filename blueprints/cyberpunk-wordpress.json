@@ -1,0 +1,23 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "landingPage": "/",
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/Lelyaler/Cyberpunk-wordpress",
+        "ref": "main"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "cyberpunk-wordpress"
+      }
+    }
+  ]
+}

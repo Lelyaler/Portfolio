@@ -1,0 +1,40 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "login": true,
+  "landingPage": "/",
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "wordpress.org/plugins",
+        "slug": "woocommerce"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "git:directory",
+        "url": "https://github.com/Lelyaler/sneakmax-woocommerce",
+        "ref": "main"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "sneakmax-woocommerce"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\nupdate_option('woocommerce_coming_soon', 'no');\nupdate_option('woocommerce_store_pages_only', 'no');\n$json_file = get_template_directory() . '/data/data.json';\nif (file_exists($json_file) && class_exists('WC_Product_Simple')) {\n    $items = array_slice(json_decode(file_get_contents($json_file), true) ?: [], 0, 9);\n    $uploads = wp_upload_dir();\n    foreach ($items as $item) {\n        $p = new WC_Product_Simple();\n        $p->set_name($item['title'] ?? 'Sneaker');\n        $price = (string)($item['price'] ?? 7990);\n        $old = isset($item['oldPrice']) ? (string)$item['oldPrice'] : $price;\n        $p->set_regular_price($old);\n        if (isset($item['oldPrice'])) {\n            $p->set_sale_price($price);\n        }\n        $p->set_price($price);\n        $p->set_description($item['description'] ?? '');\n        $p->set_status('publish');\n        $src = get_template_directory() . '/' . ltrim($item['mainImage'] ?? '', './');\n        if (file_exists($src)) {\n            $dest = trailingslashit($uploads['path']) . 'sneakmax-' . (int)$item['id'] . '.webp';\n            @copy($src, $dest);\n            $att_id = wp_insert_attachment([\n                'guid' => trailingslashit($uploads['url']) . basename($dest),\n                'post_mime_type' => 'image/webp',\n                'post_title' => $item['title'] ?? 'Sneaker',\n                'post_status' => 'inherit',\n            ], $dest);\n            if ($att_id && !is_wp_error($att_id)) {\n                $p->set_image_id($att_id);\n            }\n        }\n        $p->save();\n    }\n}\n"
+    }
+  ]
+}

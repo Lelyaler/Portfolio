@@ -1,0 +1,23 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": true,
+  "landingPage": "/wp-admin/admin.php?page=custom_meta_tags",
+  "steps": [
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "git:directory",
+        "url": "https://github.com/Lelyaler/custom-meta-tags-manager",
+        "ref": "main"
+      },
+      "options": {
+        "activate": true,
+        "targetFolderName": "custom-meta-tags-manager"
+      }
+    }
+  ]
+}

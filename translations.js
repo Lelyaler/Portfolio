@@ -194,8 +194,8 @@ const translations = {
         security: {
           badge: "Enterprise Dashboard",
           title: "Cybersecurity Operations Center",
-          desc: "Панель мониторинга сетевой безопасности и сетевого трафика с интерактивными графиками Recharts, фильтрацией инцидентов и аналитикой в реальном времени.",
-          tech: "React, TypeScript, Recharts, REST API, Vite"
+          desc: "Панель мониторинга сетевой безопасности и сетевого трафика на чистом JavaScript (ES6+) и Tailwind CSS: живой график на HTML5 Canvas, фильтрация инцидентов и журнал действий оператора.",
+          tech: "JavaScript (ES6+), HTML5, Tailwind CSS, HTML5 Canvas, Vite"
         },
         edufree: {
           badge: "Tailwind CSS",
@@ -477,8 +477,8 @@ const translations = {
         security: {
           badge: "Enterprise Dashboard",
           title: "Cybersecurity Operations Center",
-          desc: "Network security and traffic monitoring dashboard featuring interactive Recharts visualization, incident filtering, and real-time analytics.",
-          tech: "React, TypeScript, Recharts, REST API, Vite"
+          desc: "Network security and traffic monitoring dashboard built with Vanilla JavaScript (ES6+) and Tailwind CSS: live HTML5 Canvas telemetry chart, incident filtering, and operator audit log.",
+          tech: "JavaScript (ES6+), HTML5, Tailwind CSS, HTML5 Canvas, Vite"
         },
         edufree: {
           badge: "Tailwind CSS",

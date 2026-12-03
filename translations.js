@@ -114,6 +114,11 @@ const translations = {
           desc: "Кастомная тема WordPress с чистой архитектурой шаблонов на PHP без конструкторов (Elementor). Кастомайзер темы (WP Theme Customizer) для изменения цветов из админки, гибкие поля ACF Pro с автосинхронизацией Local JSON и 98+ PageSpeed.",
           tech: "WordPress, PHP, ACF Pro, Customizer API, WebP"
         },
+        techwearWp: {
+          badge: "Кастомная тема",
+          title: "Techwear Store WP",
+          desc: "Кастомная WordPress-тема интернет-магазина на PHP 8.1+ (ООП, PSR-4) без конструкторов: CPT-каталог с кэшированием Transients API, AJAX-фильтрация и чекаут через REST API с Nonce-защитой, нативный блок Gutenberg Block API v3 и тесты PHPUnit."
+        },
         sneakmaxTheme: {
           badge: "WooCommerce",
           title: "Sneakmax WooCommerce Theme",
@@ -391,6 +396,11 @@ const translations = {
           title: "Cyberpunk Promo Theme",
           desc: "Custom WordPress theme built from scratch in PHP without heavy page builders. Features real-time UI styling via WP Theme Customizer API, ACF Pro with Local JSON sync, and a 98+ Google PageSpeed score.",
           tech: "WordPress, PHP, ACF Pro, Customizer API, WebP"
+        },
+        techwearWp: {
+          badge: "Custom Theme",
+          title: "Techwear Store WP",
+          desc: "Custom WordPress e-commerce theme in PHP 8.1+ (OOP, PSR-4) without page builders: CPT catalog with Transients API caching, REST API filtering and Nonce-secured checkout, native Gutenberg Block API v3, and PHPUnit tests."
         },
         sneakmaxTheme: {
           badge: "WooCommerce",

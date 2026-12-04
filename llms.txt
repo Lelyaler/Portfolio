@@ -1,0 +1,25 @@
+# Valeriya Cherniavskaya — Full-Stack WordPress Developer
+
+> Full-Stack WordPress Developer with 4+ years of commercial experience (product engineering and end-to-end client projects since 2022). Specializes in custom PHP (OOP, PSR-4, REST API) themes and plugins without page builders, WooCommerce (HPOS), native Gutenberg (Block API v3, ACF Pro), Core Web Vitals, and technical SEO / GEO.
+
+## Links
+- Portfolio: https://lelyaler.github.io/Portfolio/
+- Live CV: https://lelyaler.github.io/cv/
+- GitHub: https://github.com/Lelyaler
+
+## Core Competencies
+- **WordPress & PHP:** Custom themes and plugins from scratch (PHP 8.2+, OOP, PSR-4, hooks/filters), custom REST API endpoints, WooCommerce (HPOS), WordPress security (nonces, `$wpdb->prepare`, sanitization).
+- **Gutenberg & Admin UI:** Native Gutenberg blocks (Block API v3) and flexible ACF Pro patterns without heavy visual page builders.
+- **Frontend & Performance:** Mobile-First (90%+ traffic), vanilla JS (ES6+), CSS3, SCSS, Tailwind CSS, BEM, Core Web Vitals optimization (LCP, INP, CLS).
+- **Deployment, Caching & SEO/GEO:** VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, Transients / Object Cache, zero-downtime migrations, technical SEO, and Schema.org JSON-LD. Clean semantic HTML without page builders and structured data provide a solid foundation for both classic SEO and AI search (GEO).
+
+## Commercial Experience Highlights
+- **MaxBitSolution (HTP Resident, iGaming product):** Partnered with SEO team to resolve critical indexing/ranking issues in 2–4 hours, built custom plugins and ACF Pro Gutenberg blocks, configured multilingual `canonical` / `hreflang` across 10+ locales, and improved LCP by 39% (3.6s -> 2.2s).
+- **End-to-End Client Projects (under NDA):** Migrated stores from Elementor to custom WooCommerce (HPOS) + Gutenberg themes, built AJAX catalogs over REST API, and managed full Docker/VPS deployments.
+
+## Selected Open-Source Projects
+- [SEO Sentinel](https://github.com/Lelyaler/seo-sentinel): Technical SEO & GEO Audit Toolkit in PHP 8.2+ (PSR-4, PHPUnit, PHPCS, DOM/XPath crawler, GeoScorer, Schema.org JSON-LD generator, SSRF-protected HTTP client, WordPress integration snippets).
+- **Techwear Store WP:** Custom e-commerce WordPress theme in PHP 8.1+ (OOP, PSR-4, Transients API, REST API checkout with nonce protection, Gutenberg Block API v3, PHPUnit).
+- **Sneakmax WooCommerce Theme:** Custom WooCommerce theme without Elementor, HPOS-ready, dynamic AJAX catalog.
+- **MultiGEO & Multi-Site Engine:** Multilingual/multi-regional localization module with `canonical`/`hreflang` management and protected REST API.
+- **Legal Corporate Theme:** Corporate WordPress theme with Block API and JSON-LD Schema.org.

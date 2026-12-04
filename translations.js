@@ -43,7 +43,7 @@ const translations = {
       comp3Title: "Frontend, Performance & CWV",
       comp3Desc: "Mobile-First (90%+ трафика), чистый CSS3 и JavaScript (ES6+) без лишнего оверхеда, SCSS, Tailwind CSS и БЭМ. Оптимизация критического рендеринга, LCP, INP и CLS.",
       comp4Title: "Деплой, Кэширование & SEO",
-      comp4Desc: "VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, кэширование (Transients / Object Cache), DNS/SSL, zero-downtime миграции, техническое SEO и Schema.org JSON-LD."
+      comp4Desc: "VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, кэширование (Transients / Object Cache), DNS/SSL, zero-downtime миграции, техническое SEO и Schema.org JSON-LD. Чистый семантический HTML без конструкторов и структурированные данные дают надёжную базу как для классического SEO, так и для AI-поиска (GEO)."
     },
     cases: {
       title: "Коммерческие кейсы",
@@ -326,7 +326,7 @@ const translations = {
       comp3Title: "Frontend, Performance & CWV",
       comp3Desc: "Mobile-First (90%+ traffic), clean CSS3 and vanilla JS (ES6+) with zero overhead, SCSS, Tailwind CSS, and BEM. Critical rendering path, LCP, INP, and CLS optimization.",
       comp4Title: "Deployment, Caching & SEO",
-      comp4Desc: "VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, caching (Transients / Object Cache), DNS/SSL, zero-downtime migrations, technical SEO, and Schema.org JSON-LD."
+      comp4Desc: "VPS (Linux/SSH), Docker, GitLab CI, Cloudflare, caching (Transients / Object Cache), DNS/SSL, zero-downtime migrations, technical SEO, and Schema.org JSON-LD. Clean semantic HTML without page builders and structured data provide a solid foundation for both classic SEO and AI search (GEO)."
     },
     cases: {
       title: "Commercial Cases",

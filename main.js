@@ -234,12 +234,7 @@ function onReveal(trigger, offset, callback) {
 
 onReveal(".about", 100, () => {
   revealTitle(".about .title .char");
-  if (isMobileDevice) {
-    gsap.to(".about .about__description", { opacity: 1, duration: 0.4 });
-    document.querySelectorAll(".about .about__description .word").forEach(w => w.style.opacity = "1");
-  } else {
-    gsap.to(".about .about__description .word", { stagger: 0.015, opacity: 1, ease: "power2.inOut" });
-  }
+  gsap.to(".about .about__description", { stagger: 0.08, opacity: 1, duration: 0.4, ease: "power2.inOut" });
 });
 onReveal(".cases", 140, () => {
   revealTitle(".cases h2 .char");

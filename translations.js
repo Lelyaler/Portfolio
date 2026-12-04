@@ -71,6 +71,7 @@ const translations = {
         m1Label: "Органический CTR",
         m2Label: "Индексация в GSC",
         m3Label: "SLA хотфиксов",
+        m3Value: "2–4 ч",
         problem: "На мультиязычной сетке сайтов (Polylang / WPML) возникали конфликты hreflang и canonical, часть региональных страниц выпадала из индекса, а обычные сниппеты уступали конкурентам по CTR.",
         solution: "Написала PHP-модуль синхронизации canonical/hreflang и валидации sitemap.xml, внедрила автогенерацию JSON-LD (FAQPage, Review, BreadcrumbList) через нативные хуки и настроила быстрый выкат фиксов в GitLab CI.",
         result: "Целевые страницы вышли на <strong>100% индексацию</strong> в GSC, расширенные сниппеты подняли органический CTR на <strong>26%</strong>, критические баги ранжирования закрывались за <strong>2–4 часа</strong>."
@@ -81,6 +82,7 @@ const translations = {
         title: "Миграция магазина с Elementor на WooCommerce (HPOS) и Gutenberg",
         m1Label: "LCP каталога",
         m2Label: "Сборка промо-лендинга",
+        m2Value: "1–2 дн → 30 мин",
         m3Label: "Активных плагинов",
         problem: "Магазин на Elementor и 25+ плагинах тормозил на мобильной фильтрации (TTFB > 1.1 с, LCP 4.3 с), а запуск каждой акционной страницы требовал 1–2 дней работы разработчика.",
         solution: "Разработала тему с нуля на PHP и WooCommerce (HPOS) с AJAX-фильтрами на REST API и кэшем в Transients, собрала кастомные блоки Gutenberg + ACF Pro и перенесла проект на VPS без простоя.",
@@ -140,7 +142,7 @@ const translations = {
         seoSentinel: {
           badge: "GEO / Technical SEO",
           title: "SEO Sentinel - Technical SEO & GEO Toolkit",
-          desc: "Инструмент глубокого технического SEO-аудита, анализа поисковой выдачи и оптимизации под нейросетевой поиск (GEO). Оценка структуры контента, автогенерация Schema.org JSON-LD, проверка HTTP-заголовков и PHPUnit-тесты.",
+          desc: "Инструмент глубокого технического SEO-аудита и оптимизации под AI-поиск (GEO): оценка готовности страницы к цитированию в Perplexity, ChatGPT Search и Google AI Overviews, проверка /llms.txt и HTTP-заголовков, автогенерация Schema.org JSON-LD, защита от SSRF и PHPUnit-тесты.",
           tech: "PHP 8.2, PSR-4, PHPUnit, GEO, Schema.org, Docker"
         },
         metaTags: {
@@ -354,6 +356,7 @@ const translations = {
         m1Label: "Organic CTR",
         m2Label: "GSC Indexation",
         m3Label: "Hotfix SLA",
+        m3Value: "2–4 h",
         problem: "A multilingual network (Polylang / WPML) suffered from hreflang/canonical conflicts and dropped regional pages in Google, while plain SERP snippets underperformed competitors on CTR.",
         solution: "Engineered a custom PHP canonical/hreflang sync and sitemap validation module, automated JSON-LD generation (FAQPage, Review, BreadcrumbList) via native hooks, and streamlined fixes via GitLab CI.",
         result: "Reached <strong>100% target indexation</strong> in GSC, boosted organic SERP CTR by <strong>26%</strong> through rich snippets, and maintained a <strong>2–4h SLA</strong> on ranking-critical bugs."
@@ -364,6 +367,7 @@ const translations = {
         title: "Migrating an Elementor Store to Custom WooCommerce (HPOS) & Gutenberg",
         m1Label: "Catalog LCP",
         m2Label: "Promo Page Launch",
+        m2Value: "1–2 days → 30 min",
         m3Label: "Active Plugins",
         problem: "A WooCommerce store built on Elementor and 25+ plugins lagged during mobile catalog filtering (TTFB > 1.1s, LCP 4.3s), and launching any promo page required 1–2 days of developer time.",
         solution: "Built a clean PHP & WooCommerce (HPOS) theme from scratch with REST API AJAX filters and Transient caching, created custom ACF Pro Gutenberg blocks, and ran a zero-downtime VPS migration.",
@@ -423,7 +427,7 @@ const translations = {
         seoSentinel: {
           badge: "GEO / Technical SEO",
           title: "SEO Sentinel - Technical SEO & GEO Toolkit",
-          desc: "Technical SEO audit, SERP structure analyzer, and Generative Engine Optimization (GEO) toolkit in PHP 8.2 (OOP, PSR-4). Features automated Schema.org JSON-LD generation, HTTP header diagnostics, and PHPUnit tests.",
+          desc: "Technical SEO audit and Generative Engine Optimization (GEO) toolkit in PHP 8.2 (OOP, PSR-4). Scores how ready a page is to be cited by AI search (Perplexity, ChatGPT Search, Google AI Overviews), checks /llms.txt and HTTP headers, generates Schema.org JSON-LD, with SSRF protection and PHPUnit tests.",
           tech: "PHP 8.2, PSR-4, PHPUnit, GEO, Schema.org, Docker"
         },
         metaTags: {

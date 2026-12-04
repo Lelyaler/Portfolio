@@ -1,6 +1,6 @@
 # Valeriya Cherniavskaya — Full-Stack WordPress Developer
 
-> Full-Stack WordPress Developer with 4+ years of commercial experience (product engineering and end-to-end client projects since 2022). Specializes in custom PHP (OOP, PSR-4, REST API) themes and plugins without page builders, WooCommerce (HPOS), native Gutenberg (Block API v3, ACF Pro), Core Web Vitals, and technical SEO / GEO.
+> Full-Stack WordPress Developer with 4 years of commercial experience (product engineering and end-to-end client projects since 2022). Specializes in custom PHP (OOP, PSR-4, REST API) themes and plugins without page builders, WooCommerce (HPOS), native Gutenberg (Block API v3, ACF Pro), Core Web Vitals, and technical SEO / GEO.
 
 ## Links
 - Portfolio: https://lelyaler.github.io/Portfolio/

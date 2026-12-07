@@ -34,7 +34,6 @@
     />
     <link
       rel="apple-touch-icon"
-      sizes="180x180"
       href="./images/favicon-32x32.png"
     />
     <link
@@ -398,11 +397,11 @@
                   <span class="wp-card__badge wp-card__badge--woo" data-i18n="cases.c3.badge">E-Commerce · End-to-End</span>
                   <span class="wp-card__feature" data-i18n="cases.c3.company">Client Store · NDA</span>
                 </div>
-                <h3 class="case-card__title" data-i18n="cases.c3.title">Migrating an Elementor Store to Custom WooCommerce (HPOS) &amp; Gutenberg</h3>
+                <h3 class="case-card__title" data-i18n="cases.c3.title">Replacing Elementor with a Custom Gutenberg &amp; WooCommerce (HPOS) Theme</h3>
 
                 <div class="case-card__metrics">
                   <div class="case-metric">
-                    <span class="case-metric__value">4.3s → ~1.9s</span>
+                    <span class="case-metric__value" data-i18n="cases.c3.m1Value">4.3s → ~1.9s</span>
                     <span class="case-metric__label" data-i18n="cases.c3.m1Label">Catalog LCP</span>
                   </div>
                   <div class="case-metric">
@@ -422,11 +421,11 @@
                   </div>
                   <div class="case-step">
                     <span class="case-step__label" data-i18n="cases.labels.solution">What I Built</span>
-                    <p class="case-step__text" data-i18n="cases.c3.solution">Built a clean PHP &amp; WooCommerce (HPOS) theme from scratch with REST API AJAX filters and Transient caching, created custom ACF Pro Gutenberg blocks, and ran a zero-downtime VPS migration.</p>
+                    <p class="case-step__text" data-i18n="cases.c3.solution">Built a custom PHP theme with WooCommerce (HPOS) support, REST API AJAX filters, and Transient caching, created custom ACF Pro Gutenberg blocks, and migrated the store to a Dockerized VPS with zero downtime.</p>
                   </div>
                   <div class="case-step case-step--result">
                     <span class="case-step__label" data-i18n="cases.labels.result">Impact</span>
-                    <p class="case-step__text" data-i18n="cases.c3.result" data-i18n-html="true">Accelerated catalog rendering <strong>more than 2x</strong> (LCP ~<strong>1.9s</strong>), enabled editors to assemble promo pages in <strong>30 minutes</strong> without dev tickets, and trimmed plugins from 25+ down to 5.</p>
+                    <p class="case-step__text" data-i18n="cases.c3.result" data-i18n-html="true">Accelerated catalog rendering <strong>more than 2x</strong> (LCP ~<strong>1.9s</strong>), enabled editors to assemble promo pages in <strong>30 minutes</strong> without dev tickets, and trimmed active plugins from 25+ down to 5.</p>
                   </div>
                 </div>
               </div>
@@ -1400,7 +1399,8 @@
     let brush = null;
     function takeHold(u, v, radius = 0.22) {
       const list = [];
-      for (let k = 0; k < count; k++) {
+      for (let j = 1; j < N; j++) for (let i = 1; i < N; i++) {
+        const k = j * M + i;
         const dx = rest[k * 2] + ux[k] - u, dy = rest[k * 2 + 1] + uy[k] - v, w = Math.exp(-(dx * dx + dy * dy) / (radius * radius));
         if (w > 0.02) list.push([k, w, ux[k], uy[k]]);
       }
@@ -1448,13 +1448,15 @@
         vx[k] += ((u0 + brush.px * w - ux[k]) * K - vx[k] * D) * dt;
         vy[k] += ((v0 + brush.py * w - uy[k]) * K - vy[k] * D) * dt;
       }
-      for (let k = 0; k < count; k++) {
+      for (let j = 1; j < N; j++) for (let i = 1; i < N; i++) {
+        const k = j * M + i;
         ux[k] += vx[k] * dt;
         uy[k] += vy[k] * dt;
       }
     }
     function poke(u, v, dx, dy, radius = 0.09) {
-      for (let k = 0; k < count; k++) {
+      for (let j = 1; j < N; j++) for (let i = 1; i < N; i++) {
+        const k = j * M + i;
         const ax = rest[k * 2] - u, ay = rest[k * 2 + 1] - v, w = Math.exp(-(ax * ax + ay * ay) / (radius * radius));
         vx[k] += dx * w;
         vy[k] += dy * w;
@@ -1567,8 +1569,10 @@
     }
     function endAct() {
       act = null;
+      handGrip = false;
       fly.style.opacity = "0";
       hand.style.opacity = "0";
+      hand.classList.remove("shut");
       lookAt = null;
       if (handHeld) {
         handHeld = false;

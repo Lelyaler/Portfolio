@@ -79,14 +79,15 @@ const translations = {
       c3: {
         badge: "E-Commerce · Под ключ",
         company: "Клиентский проект · NDA",
-        title: "Миграция магазина с Elementor на WooCommerce (HPOS) и Gutenberg",
+        title: "Отказ от Elementor: кастомная тема с Gutenberg и WooCommerce (HPOS)",
         m1Label: "LCP каталога",
+        m1Value: "4.3 с → ~1.9 с",
         m2Label: "Сборка промо-лендинга",
         m2Value: "1–2 дн → 30 мин",
         m3Label: "Активных плагинов",
         problem: "Магазин на Elementor и 25+ плагинах тормозил на мобильной фильтрации (TTFB > 1.1 с, LCP 4.3 с), а запуск каждой акционной страницы требовал 1–2 дней работы разработчика.",
-        solution: "Разработала тему с нуля на PHP и WooCommerce (HPOS) с AJAX-фильтрами на REST API и кэшем в Transients, собрала кастомные блоки Gutenberg + ACF Pro и перенесла проект на VPS без простоя.",
-        result: "Каталог ускорился <strong>более чем в 2 раза</strong> (LCP до ~<strong>1.9 с</strong>), контент-менеджеры сами собирают лендинги за <strong>30 минут</strong> без правок кода, а база плагинов сократилась с 25+ до 5."
+        solution: "Разработала кастомную тему на PHP с поддержкой WooCommerce (HPOS), AJAX-фильтрами на REST API и кэшем в Transients, собрала кастомные блоки Gutenberg + ACF Pro и перенесла проект на VPS (Docker) без простоя.",
+        result: "Каталог ускорился <strong>более чем в 2 раза</strong> (LCP до ~<strong>1.9 с</strong>), контент-менеджеры сами собирают лендинги за <strong>30 минут</strong> без правок кода, а число активных плагинов сократилось с 25+ до 5."
       }
     },
     skills: {
@@ -364,14 +365,15 @@ const translations = {
       c3: {
         badge: "E-Commerce · End-to-End",
         company: "Client Store · NDA",
-        title: "Migrating an Elementor Store to Custom WooCommerce (HPOS) & Gutenberg",
+        title: "Replacing Elementor with a Custom Gutenberg & WooCommerce (HPOS) Theme",
         m1Label: "Catalog LCP",
+        m1Value: "4.3s → ~1.9s",
         m2Label: "Promo Page Launch",
         m2Value: "1–2 days → 30 min",
         m3Label: "Active Plugins",
         problem: "A WooCommerce store built on Elementor and 25+ plugins lagged during mobile catalog filtering (TTFB > 1.1s, LCP 4.3s), and launching any promo page required 1–2 days of developer time.",
-        solution: "Built a clean PHP & WooCommerce (HPOS) theme from scratch with REST API AJAX filters and Transient caching, created custom ACF Pro Gutenberg blocks, and ran a zero-downtime VPS migration.",
-        result: "Accelerated catalog rendering <strong>more than 2x</strong> (LCP ~<strong>1.9s</strong>), enabled editors to assemble promo pages in <strong>30 minutes</strong> without dev tickets, and trimmed plugins from 25+ down to 5."
+        solution: "Built a custom PHP theme with WooCommerce (HPOS) support, REST API AJAX filters, and Transient caching, created custom ACF Pro Gutenberg blocks, and migrated the store to a Dockerized VPS with zero downtime.",
+        result: "Accelerated catalog rendering <strong>more than 2x</strong> (LCP ~<strong>1.9s</strong>), enabled editors to assemble promo pages in <strong>30 minutes</strong> without dev tickets, and trimmed active plugins from 25+ down to 5."
       }
     },
     skills: {

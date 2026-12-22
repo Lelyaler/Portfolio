@@ -96,6 +96,22 @@ const translations = {
       groupFrontend: "Frontend & Интерфейсы",
       groupTooling: "Инструменты & Деплой"
     },
+    imgAlt: {
+      photo: "Валерия Чернявская — Full-Stack WordPress разработчица, фото",
+      seoSentinel: "Интерфейс SEO Sentinel: отчёт технического SEO-аудита и оценка готовности страницы к AI-поиску",
+      multigeo: "Админ-панель плагина MultiGEO: настройки регионального таргетинга, canonical/hreflang и ключ REST API",
+      sneakmax: "Главная страница WooCommerce-магазина кроссовок Sneakmax с промо-баннером",
+      legal: "Корпоративный сайт юридической компании на теме с кастомными блоками Gutenberg",
+      metaTags: "Настройки плагина Custom Meta Tags Manager: canonical, robots, OpenGraph и JSON-LD",
+      techwear: "Главный экран магазина экипировки Techwear на кастомной WordPress-теме",
+      cyberpunk: "Промо-сайт в стиле киберпанк на кастомной WordPress-теме с неоновым дизайном",
+      spinpulse: "Игровое лобби SpinPulse: сетка слотов, джекпот-счётчик и турниры",
+      novapay: "Финтех-лендинг NOVA Pay в тёмной теме с интерактивной банковской картой",
+      gamevault: "Игровой портал GameVault: каталог игр с фильтрами по жанрам",
+      crypto: "Маркетплейс криптостикеров Crypto-sticky: главный экран и статистика торгов",
+      soc: "Дашборд центра кибербезопасности: метрики запросов, график трафика и коды ответов",
+      linkflow: "Главный экран SaaS-платформы LinkFlow с анимированным пейзажем"
+    },
     projects: {
       title: "Open-Source проекты",
       lead: "Личные инженерные проекты с открытым кодом и живыми демо в браузере: коммерческий код закрыт NDA, поэтому архитектуру PHP/WP показываю на собственных модулях.",
@@ -381,6 +397,22 @@ const translations = {
       groupWp: "WordPress & Backend",
       groupFrontend: "Frontend & Interfaces",
       groupTooling: "Tools & Deployment"
+    },
+    imgAlt: {
+      photo: "Valeriya Cherniavskaya, Full-Stack WordPress Developer, portrait",
+      seoSentinel: "SEO Sentinel interface: technical SEO audit report and AI search readiness score",
+      multigeo: "MultiGEO plugin admin panel: regional targeting settings, canonical/hreflang and REST API key",
+      sneakmax: "Sneakmax WooCommerce sneaker store homepage with promo banner",
+      legal: "Law firm corporate website built on a theme with custom Gutenberg blocks",
+      metaTags: "Custom Meta Tags Manager plugin settings: canonical, robots, OpenGraph and JSON-LD",
+      techwear: "Techwear gear store hero section on a custom WordPress theme",
+      cyberpunk: "Cyberpunk-style promo website on a custom WordPress theme with neon design",
+      spinpulse: "SpinPulse gaming lobby: slot grid, jackpot ticker and tournaments",
+      novapay: "NOVA Pay dark-theme fintech landing page with interactive bank card",
+      gamevault: "GameVault gaming portal: game catalog with genre filters",
+      crypto: "Crypto-sticky marketplace for crypto stickers: hero section and trading stats",
+      soc: "Cybersecurity operations dashboard: request metrics, traffic chart and response codes",
+      linkflow: "LinkFlow SaaS platform hero section with animated landscape"
     },
     projects: {
       title: "Open-Source Projects",
